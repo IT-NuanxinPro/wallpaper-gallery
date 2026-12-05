@@ -1,14 +1,28 @@
 {
-  "generatedAt": "2026-12-03T19:03:26.554Z",
+  "generatedAt": "2026-12-05T00:08:08.964Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-04T19:03:26.554Z",
+  "windowStart": "2026-09-06T00:08:08.964Z",
   "series": "bing",
   "total": 89,
   "tags": [
     {
+      "tag": "帝企鹅的家园",
+      "score": 1.322346,
+      "views": 4,
+      "downloads": 1,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-01T00:00:00Z",
+      "series": [
+        "bing"
+      ],
+      "topWallpapers": [
+        "bing-2026-12-01.jpg"
+      ]
+    },
+    {
       "tag": "掠过海面",
-      "score": 1.341757,
+      "score": 1.304717,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -22,7 +36,7 @@
     },
     {
       "tag": "彩虹落下的地方",
-      "score": 1.312795,
+      "score": 1.276555,
       "views": 4,
       "downloads": 3,
       "wallpaperCount": 1,
@@ -36,7 +50,7 @@
     },
     {
       "tag": "跨越时光的桥梁",
-      "score": 1.311111,
+      "score": 1.274917,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -50,7 +64,7 @@
     },
     {
       "tag": "灰金交织的峡谷",
-      "score": 1.261653,
+      "score": 1.226824,
       "views": 2,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -64,7 +78,7 @@
     },
     {
       "tag": "滑移中的斯凯岛",
-      "score": 1.235534,
+      "score": 1.201426,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -77,22 +91,8 @@
       ]
     },
     {
-      "tag": "帝企鹅的家园",
-      "score": 1.160648,
-      "views": 2,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-01T00:00:00Z",
-      "series": [
-        "bing"
-      ],
-      "topWallpapers": [
-        "bing-2026-12-01.jpg"
-      ]
-    },
-    {
       "tag": "美国西南部的一场雪",
-      "score": 1.132977,
+      "score": 1.1017,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -106,7 +106,7 @@
     },
     {
       "tag": "秋日的保护色",
-      "score": 1.1071,
+      "score": 1.076537,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -120,7 +120,7 @@
     },
     {
       "tag": "海浪间的庇护所",
-      "score": 1.082539,
+      "score": 1.052655,
       "views": 3,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -134,7 +134,7 @@
     },
     {
       "tag": "自然中的几何之美",
-      "score": 1.081813,
+      "score": 1.051949,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -148,7 +148,7 @@
     },
     {
       "tag": "陶瓦屋顶下的梦",
-      "score": 1.079343,
+      "score": 1.049546,
       "views": 4,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -161,8 +161,22 @@
       ]
     },
     {
+      "tag": "水岸边的生命",
+      "score": 0.999869,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-05T00:00:00Z",
+      "series": [
+        "bing"
+      ],
+      "topWallpapers": [
+        "bing-2026-12-05.jpg"
+      ]
+    },
+    {
       "tag": "走进广阔的大自然",
-      "score": 1.016862,
+      "score": 0.98879,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -176,7 +190,7 @@
     },
     {
       "tag": "在峡湾中大快朵颐",
-      "score": 1.009368,
+      "score": 0.981503,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -190,7 +204,7 @@
     },
     {
       "tag": "历经岁月，屹立不倒",
-      "score": 1.007327,
+      "score": 0.979519,
       "views": 4,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -203,8 +217,22 @@
       ]
     },
     {
+      "tag": "让野外的斑点身影长存",
+      "score": 0.977032,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-04T00:00:00Z",
+      "series": [
+        "bing"
+      ],
+      "topWallpapers": [
+        "bing-2026-12-04.jpg"
+      ]
+    },
+    {
       "tag": "唯有向上发展",
-      "score": 0.994913,
+      "score": 0.967447,
       "views": 4,
       "downloads": 3,
       "wallpaperCount": 1,
@@ -218,7 +246,7 @@
     },
     {
       "tag": "思想在此成形",
-      "score": 0.986314,
+      "score": 0.959086,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -232,7 +260,7 @@
     },
     {
       "tag": "奇妙纷呈的森林",
-      "score": 0.967365,
+      "score": 0.94066,
       "views": 9,
       "downloads": 3,
       "wallpaperCount": 1,
@@ -246,7 +274,7 @@
     },
     {
       "tag": "瓦莱塔的黎明",
-      "score": 0.959396,
+      "score": 0.932911,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -260,7 +288,7 @@
     },
     {
       "tag": "惬意放松，尽享海岛时光",
-      "score": 0.907084,
+      "score": 0.882044,
       "views": 7,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -274,7 +302,7 @@
     },
     {
       "tag": "没有建筑师的建筑杰作",
-      "score": 0.905921,
+      "score": 0.880912,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -288,7 +316,7 @@
     },
     {
       "tag": "从黄昏狩猎到黎明",
-      "score": 0.902792,
+      "score": 0.87787,
       "views": 3,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -302,7 +330,7 @@
     },
     {
       "tag": "霜染枝叶",
-      "score": 0.899244,
+      "score": 0.87442,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -316,7 +344,7 @@
     },
     {
       "tag": "冰下秘境",
-      "score": 0.858636,
+      "score": 0.834933,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -330,7 +358,7 @@
     },
     {
       "tag": "艺术与韵律交汇之地",
-      "score": 0.83238,
+      "score": 0.809402,
       "views": 2,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -344,7 +372,7 @@
     },
     {
       "tag": "泛舟如画秋林",
-      "score": 0.828489,
+      "score": 0.805618,
       "views": 7,
       "downloads": 4,
       "wallpaperCount": 1,
@@ -358,7 +386,7 @@
     },
     {
       "tag": "穿越毛伊岛的绿色隧道",
-      "score": 0.818561,
+      "score": 0.795964,
       "views": 3,
       "downloads": 3,
       "wallpaperCount": 1,
@@ -372,7 +400,7 @@
     },
     {
       "tag": "向山巅再迈一步",
-      "score": 0.770637,
+      "score": 0.749363,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -386,7 +414,7 @@
     },
     {
       "tag": "林间迷雾",
-      "score": 0.767798,
+      "score": 0.746602,
       "views": 6,
       "downloads": 4,
       "wallpaperCount": 1,
@@ -400,7 +428,7 @@
     },
     {
       "tag": "光芒四射的节日",
-      "score": 0.743189,
+      "score": 0.722673,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -414,7 +442,7 @@
     },
     {
       "tag": "归来的草原巨兽",
-      "score": 0.726215,
+      "score": 0.706167,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -428,7 +456,7 @@
     },
     {
       "tag": "群峰间的宁静",
-      "score": 0.712101,
+      "score": 0.692442,
       "views": 4,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -442,7 +470,7 @@
     },
     {
       "tag": "写在冰上的未来",
-      "score": 0.62379,
+      "score": 0.60657,
       "views": 3,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -456,7 +484,7 @@
     },
     {
       "tag": "展翅高飞的时节",
-      "score": 0.621339,
+      "score": 0.604186,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -470,7 +498,7 @@
     },
     {
       "tag": "书香里的极致华美",
-      "score": 0.618265,
+      "score": 0.601198,
       "views": 5,
       "downloads": 3,
       "wallpaperCount": 1,
@@ -484,7 +512,7 @@
     },
     {
       "tag": "往昔帝国的幽影",
-      "score": 0.617767,
+      "score": 0.600713,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -498,7 +526,7 @@
     },
     {
       "tag": "静水映斑斓",
-      "score": 0.609402,
+      "score": 0.592579,
       "views": 6,
       "downloads": 4,
       "wallpaperCount": 1,
@@ -512,7 +540,7 @@
     },
     {
       "tag": "群峰与宁静相遇之地",
-      "score": 0.597685,
+      "score": 0.581185,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -526,7 +554,7 @@
     },
     {
       "tag": "大自然的金色明镜",
-      "score": 0.593678,
+      "score": 0.577289,
       "views": 3,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -536,34 +564,6 @@
       ],
       "topWallpapers": [
         "bing-2026-10-27.jpg"
-      ]
-    },
-    {
-      "tag": "大自然的秋日乐章",
-      "score": 0.580118,
-      "views": 3,
-      "downloads": 1,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-10-26T00:00:00Z",
-      "series": [
-        "bing"
-      ],
-      "topWallpapers": [
-        "bing-2026-10-26.jpg"
-      ]
-    },
-    {
-      "tag": "历史守望之地",
-      "score": 0.576397,
-      "views": 1,
-      "downloads": 1,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-10-28T00:00:00Z",
-      "series": [
-        "bing"
-      ],
-      "topWallpapers": [
-        "bing-2026-10-28.jpg"
       ]
     }
   ]
