@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T05:47:17.213Z",
+  "generatedAt": "2026-12-09T02:53:58.978Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-09T05:47:17.213Z",
+  "windowStart": "2026-09-10T02:53:58.978Z",
   "series": "mobile",
   "total": 386,
   "tags": [
     {
       "tag": "人像",
-      "score": 57.950677,
-      "views": 991,
+      "score": 56.819076,
+      "views": 1000,
       "downloads": 166,
       "wallpaperCount": 109,
       "latestCreatedAt": "2026-11-17 00:45:20",
@@ -41,8 +41,8 @@
     },
     {
       "tag": "清新",
-      "score": 23.170767,
-      "views": 430,
+      "score": 22.723621,
+      "views": 435,
       "downloads": 65,
       "wallpaperCount": 51,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
@@ -74,8 +74,8 @@
     },
     {
       "tag": "魅力",
-      "score": 16.971938,
-      "views": 473,
+      "score": 16.640228,
+      "views": 476,
       "downloads": 87,
       "wallpaperCount": 34,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
@@ -107,8 +107,8 @@
     },
     {
       "tag": "长发",
-      "score": 15.04853,
-      "views": 248,
+      "score": 14.758912,
+      "views": 251,
       "downloads": 44,
       "wallpaperCount": 27,
       "latestCreatedAt": "2026-11-17 00:45:20",
@@ -140,9 +140,9 @@
     },
     {
       "tag": "风景",
-      "score": 10.474782,
-      "views": 134,
-      "downloads": 25,
+      "score": 10.33218,
+      "views": 139,
+      "downloads": 29,
       "wallpaperCount": 16,
       "latestCreatedAt": "2026-11-17 00:45:20",
       "series": [
@@ -173,9 +173,9 @@
     },
     {
       "tag": "插画",
-      "score": 9.395171,
-      "views": 91,
-      "downloads": 23,
+      "score": 9.28506,
+      "views": 96,
+      "downloads": 27,
       "wallpaperCount": 17,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
       "series": [
@@ -187,11 +187,11 @@
           "cdnTag": "v1.5.19"
         },
         {
-          "thumbnail": "/thumbnail/mobile/插画/萌宠/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193714_272.webp",
+          "thumbnail": "/thumbnail/mobile/插画/风景/0.webp",
           "cdnTag": "v1.5.19"
         },
         {
-          "thumbnail": "/thumbnail/mobile/插画/风景/0.webp",
+          "thumbnail": "/thumbnail/mobile/插画/萌宠/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193714_272.webp",
           "cdnTag": "v1.5.19"
         },
         {
@@ -206,8 +206,8 @@
     },
     {
       "tag": "阳光",
-      "score": 9.126334,
-      "views": 180,
+      "score": 8.945715,
+      "views": 182,
       "downloads": 36,
       "wallpaperCount": 24,
       "latestCreatedAt": "2026-10-13T07:21:53.023Z",
@@ -224,11 +224,11 @@
           "cdnTag": "v1.4.67"
         },
         {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E4%BA%BA%E5%83%8F-%E5%A4%8F%E6%97%A5-%E5%A4%A7%E6%B5%B7.webp",
+          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD-%E5%86%AC%E6%97%A5%E5%B0%91%E5%A5%B3.webp",
           "cdnTag": "v1.4.67"
         },
         {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD-%E5%86%AC%E6%97%A5%E5%B0%91%E5%A5%B3.webp",
+          "thumbnail": "/thumbnail/mobile/人像/清新/%E4%BA%BA%E5%83%8F-%E5%A4%8F%E6%97%A5-%E5%A4%A7%E6%B5%B7.webp",
           "cdnTag": "v1.4.67"
         },
         {
@@ -239,8 +239,8 @@
     },
     {
       "tag": "氛围感",
-      "score": 8.038864,
-      "views": 61,
+      "score": 7.882664,
+      "views": 62,
       "downloads": 11,
       "wallpaperCount": 11,
       "latestCreatedAt": "2026-11-17 00:45:20",
@@ -272,8 +272,8 @@
     },
     {
       "tag": "优雅",
-      "score": 7.24482,
-      "views": 120,
+      "score": 7.102882,
+      "views": 121,
       "downloads": 24,
       "wallpaperCount": 19,
       "latestCreatedAt": "2026-11-12T09:14:02.192Z",
@@ -305,9 +305,9 @@
     },
     {
       "tag": "治愈系",
-      "score": 6.999768,
-      "views": 85,
-      "downloads": 20,
+      "score": 6.930166,
+      "views": 91,
+      "downloads": 23,
       "wallpaperCount": 7,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
       "series": [
@@ -319,26 +319,26 @@
           "cdnTag": "v1.5.19"
         },
         {
-          "thumbnail": "/thumbnail/mobile/IP形象/多啦A梦/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193702_076.webp",
-          "cdnTag": "v1.5.19"
-        },
-        {
           "thumbnail": "/thumbnail/mobile/插画/萌宠/2.webp",
           "cdnTag": "v1.5.19"
         },
         {
-          "thumbnail": "/thumbnail/mobile/插画/萌宠/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193714_272.webp",
+          "thumbnail": "/thumbnail/mobile/插画/风景/0.webp",
           "cdnTag": "v1.5.19"
         },
         {
-          "thumbnail": "/thumbnail/mobile/插画/风景/0.webp",
+          "thumbnail": "/thumbnail/mobile/IP形象/多啦A梦/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193702_076.webp",
+          "cdnTag": "v1.5.19"
+        },
+        {
+          "thumbnail": "/thumbnail/mobile/插画/萌宠/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193714_272.webp",
           "cdnTag": "v1.5.19"
         }
       ]
     },
     {
       "tag": "明星",
-      "score": 6.824801,
+      "score": 6.687492,
       "views": 22,
       "downloads": 5,
       "wallpaperCount": 9,
@@ -371,7 +371,7 @@
     },
     {
       "tag": "动漫",
-      "score": 6.35506,
+      "score": 6.227202,
       "views": 100,
       "downloads": 25,
       "wallpaperCount": 17,
@@ -404,7 +404,7 @@
     },
     {
       "tag": "花卉",
-      "score": 5.742241,
+      "score": 5.626712,
       "views": 27,
       "downloads": 3,
       "wallpaperCount": 8,
@@ -437,9 +437,9 @@
     },
     {
       "tag": "萌宠",
-      "score": 4.92529,
-      "views": 37,
-      "downloads": 13,
+      "score": 4.852027,
+      "views": 39,
+      "downloads": 14,
       "wallpaperCount": 9,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
       "series": [
@@ -470,9 +470,9 @@
     },
     {
       "tag": "夏日",
-      "score": 4.873159,
-      "views": 61,
-      "downloads": 8,
+      "score": 4.800113,
+      "views": 62,
+      "downloads": 9,
       "wallpaperCount": 14,
       "latestCreatedAt": "2026-10-11T01:53:44.862Z",
       "series": [
@@ -488,22 +488,22 @@
           "cdnTag": "v1.4.64"
         },
         {
+          "thumbnail": "/thumbnail/mobile/插画/风景/0%20(11).webp",
+          "cdnTag": "v1.4.63"
+        },
+        {
           "thumbnail": "/thumbnail/mobile/人像/清新/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_090440_128.webp",
           "cdnTag": "v1.4.64"
         },
         {
           "thumbnail": "/thumbnail/mobile/动漫/二次元/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_090737_062.webp",
           "cdnTag": "v1.4.64"
-        },
-        {
-          "thumbnail": "/thumbnail/mobile/动漫/Hello Kitty/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_091236_057.webp",
-          "cdnTag": "v1.4.64"
         }
       ]
     },
     {
       "tag": "夜晚",
-      "score": 4.745081,
+      "score": 4.649615,
       "views": 78,
       "downloads": 7,
       "wallpaperCount": 13,
@@ -536,7 +536,7 @@
     },
     {
       "tag": "黑色蕾丝",
-      "score": 4.385182,
+      "score": 4.296956,
       "views": 20,
       "downloads": 6,
       "wallpaperCount": 6,
@@ -569,8 +569,8 @@
     },
     {
       "tag": "清新人像",
-      "score": 4.074146,
-      "views": 59,
+      "score": 3.999677,
+      "views": 60,
       "downloads": 10,
       "wallpaperCount": 5,
       "latestCreatedAt": "2026-11-09T06:12:23.160Z",
@@ -602,9 +602,9 @@
     },
     {
       "tag": "IP形象",
-      "score": 3.872841,
-      "views": 66,
-      "downloads": 10,
+      "score": 3.817644,
+      "views": 69,
+      "downloads": 11,
       "wallpaperCount": 5,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
       "series": [
@@ -635,8 +635,8 @@
     },
     {
       "tag": "樱花",
-      "score": 3.730617,
-      "views": 36,
+      "score": 3.67691,
+      "views": 39,
       "downloads": 9,
       "wallpaperCount": 7,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
@@ -668,8 +668,8 @@
     },
     {
       "tag": "自然光",
-      "score": 3.691364,
-      "views": 54,
+      "score": 3.630131,
+      "views": 56,
       "downloads": 6,
       "wallpaperCount": 5,
       "latestCreatedAt": "2026-11-17 00:45:20",
@@ -701,7 +701,7 @@
     },
     {
       "tag": "可爱",
-      "score": 3.592856,
+      "score": 3.520571,
       "views": 33,
       "downloads": 9,
       "wallpaperCount": 10,
@@ -734,7 +734,7 @@
     },
     {
       "tag": "微笑",
-      "score": 3.503368,
+      "score": 3.432884,
       "views": 69,
       "downloads": 12,
       "wallpaperCount": 8,
@@ -767,7 +767,7 @@
     },
     {
       "tag": "创意",
-      "score": 3.258311,
+      "score": 3.192757,
       "views": 26,
       "downloads": 5,
       "wallpaperCount": 8,
@@ -800,7 +800,7 @@
     },
     {
       "tag": "暖色调",
-      "score": 3.236074,
+      "score": 3.170967,
       "views": 24,
       "downloads": 1,
       "wallpaperCount": 4,
@@ -829,8 +829,8 @@
     },
     {
       "tag": "少女",
-      "score": 3.04446,
-      "views": 87,
+      "score": 2.985409,
+      "views": 88,
       "downloads": 25,
       "wallpaperCount": 7,
       "latestCreatedAt": "2026-10-13T07:21:53.023Z",
@@ -843,11 +843,11 @@
           "cdnTag": "v1.4.64"
         },
         {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E4%BA%BA%E5%83%8F-%E5%A4%8F%E6%97%A5-%E5%A4%A7%E6%B5%B7.webp",
+          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD-%E5%86%AC%E6%97%A5%E5%B0%91%E5%A5%B3.webp",
           "cdnTag": "v1.4.67"
         },
         {
-          "thumbnail": "/thumbnail/mobile/人像/清新/%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD-%E5%86%AC%E6%97%A5%E5%B0%91%E5%A5%B3.webp",
+          "thumbnail": "/thumbnail/mobile/人像/清新/%E4%BA%BA%E5%83%8F-%E5%A4%8F%E6%97%A5-%E5%A4%A7%E6%B5%B7.webp",
           "cdnTag": "v1.4.67"
         },
         {
@@ -862,8 +862,8 @@
     },
     {
       "tag": "留白构图",
-      "score": 2.725727,
-      "views": 29,
+      "score": 2.676423,
+      "views": 30,
       "downloads": 1,
       "wallpaperCount": 3,
       "latestCreatedAt": "2026-11-17T00:41:03.974Z",
@@ -887,7 +887,7 @@
     },
     {
       "tag": "花朵",
-      "score": 2.58684,
+      "score": 2.534795,
       "views": 14,
       "downloads": 5,
       "wallpaperCount": 8,
@@ -920,7 +920,7 @@
     },
     {
       "tag": "夜色",
-      "score": 2.517093,
+      "score": 2.466451,
       "views": 18,
       "downloads": 5,
       "wallpaperCount": 4,
@@ -949,7 +949,7 @@
     },
     {
       "tag": "二次元",
-      "score": 2.406772,
+      "score": 2.35835,
       "views": 55,
       "downloads": 15,
       "wallpaperCount": 6,
@@ -982,7 +982,7 @@
     },
     {
       "tag": "柔光人像",
-      "score": 2.386447,
+      "score": 2.338434,
       "views": 37,
       "downloads": 7,
       "wallpaperCount": 3,
@@ -1007,7 +1007,7 @@
     },
     {
       "tag": "海绵宝宝",
-      "score": 2.381011,
+      "score": 2.333108,
       "views": 23,
       "downloads": 4,
       "wallpaperCount": 7,
@@ -1040,7 +1040,7 @@
     },
     {
       "tag": "海滩",
-      "score": 2.287652,
+      "score": 2.241626,
       "views": 44,
       "downloads": 7,
       "wallpaperCount": 6,
@@ -1073,7 +1073,7 @@
     },
     {
       "tag": "哥特风",
-      "score": 2.258084,
+      "score": 2.212653,
       "views": 13,
       "downloads": 4,
       "wallpaperCount": 3,
@@ -1098,7 +1098,7 @@
     },
     {
       "tag": "长发少女",
-      "score": 2.252514,
+      "score": 2.207196,
       "views": 17,
       "downloads": 2,
       "wallpaperCount": 3,
@@ -1123,7 +1123,7 @@
     },
     {
       "tag": "彩色玻璃",
-      "score": 2.140544,
+      "score": 2.097478,
       "views": 15,
       "downloads": 1,
       "wallpaperCount": 3,
@@ -1148,8 +1148,8 @@
     },
     {
       "tag": "黑丝",
-      "score": 2.049568,
-      "views": 70,
+      "score": 2.012154,
+      "views": 71,
       "downloads": 11,
       "wallpaperCount": 5,
       "latestCreatedAt": "2026-10-13T07:21:53.023Z",
@@ -1181,8 +1181,8 @@
     },
     {
       "tag": "宁静",
-      "score": 1.983999,
-      "views": 108,
+      "score": 1.944083,
+      "views": 109,
       "downloads": 7,
       "wallpaperCount": 5,
       "latestCreatedAt": "2026-10-13T07:21:53.023Z",
@@ -1214,7 +1214,7 @@
     },
     {
       "tag": "文字",
-      "score": 1.965361,
+      "score": 1.92582,
       "views": 17,
       "downloads": 2,
       "wallpaperCount": 4,
@@ -1243,7 +1243,7 @@
     },
     {
       "tag": "卷发",
-      "score": 1.905264,
+      "score": 1.866932,
       "views": 21,
       "downloads": 2,
       "wallpaperCount": 2,
