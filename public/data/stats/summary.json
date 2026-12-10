@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-09T02:53:47.513Z",
+  "exportedAt": "2026-12-10T07:05:14.983Z",
   "series": {
     "desktop": {
       "count": 1335,
-      "totalViews": 42112,
-      "totalDownloads": 14246,
+      "totalViews": 42265,
+      "totalDownloads": 14296,
       "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
       "weekStart": "2026-12-07",
       "monthStart": "2026-12-01",
@@ -16,8 +16,8 @@
     },
     "mobile": {
       "count": 988,
-      "totalViews": 20367,
-      "totalDownloads": 6861,
+      "totalViews": 20427,
+      "totalDownloads": 6863,
       "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
       "weekStart": "2026-12-07",
       "monthStart": "2026-12-01",
@@ -28,7 +28,7 @@
     },
     "avatar": {
       "count": 685,
-      "totalViews": 1973,
+      "totalViews": 1978,
       "totalDownloads": 1021,
       "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
       "weekStart": "2026-12-07",
@@ -40,8 +40,8 @@
     },
     "video": {
       "count": 80,
-      "totalViews": 2369,
-      "totalDownloads": 365,
+      "totalViews": 2392,
+      "totalDownloads": 370,
       "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
       "weekStart": "2026-12-07",
       "monthStart": "2026-12-01",
@@ -51,9 +51,9 @@
       "legacyDownloads": 1
     },
     "bing": {
-      "count": 2752,
-      "totalViews": 4572,
-      "totalDownloads": 3388,
+      "count": 2753,
+      "totalViews": 4578,
+      "totalDownloads": 3394,
       "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
       "weekStart": "2026-12-07",
       "monthStart": "2026-12-01",
