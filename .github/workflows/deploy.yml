@@ -1,5 +1,5 @@
 name: Deploy to Cloudflare Pages
-run-name: ${{ inputs.publication_id && format('video:{0}:{1}', inputs.publication_id, inputs.minimum_data_ref) || format('deploy:{0}:{1}', github.event_name, github.run_number) }}
+run-name: ${{ inputs.publication_id && format('{0}:{1}:{2}', inputs.publication_kind || 'video', inputs.publication_id, inputs.minimum_data_ref) || format('deploy:{0}:{1}', github.event_name, github.run_number) }}
 
 on:
   push:
@@ -9,8 +9,14 @@ on:
     - cron: '47 19 * * *'
   workflow_dispatch:
     inputs:
+      publication_kind:
+        description: Publication type
+        required: false
+        type: choice
+        default: video
+        options: [video, image]
       publication_id:
-        description: Video publication identifier
+        description: Image batch or video publication identifier
         required: false
         type: string
       minimum_data_ref:
@@ -62,6 +68,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.REPO_TOKEN || github.token }}
           PUBLICATION_ID: ${{ inputs.publication_id }}
+          PUBLICATION_KIND: ${{ inputs.publication_kind || 'video' }}
           MINIMUM_DATA_REF: ${{ inputs.minimum_data_ref }}
         run: node scripts/prepare-deploy-data.js
 
@@ -89,7 +96,7 @@ jobs:
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
         run: pnpm build:seo
 
-      # 构建完成后才写资产；视频发布禁止removed，其余部署延续完整快照差集处理。
+      # 构建完成后才写资产；指定批次发布禁止removed，其余部署延续完整快照差集处理。
       - name: Sync wallpaper assets to Supabase
         env:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
@@ -113,10 +120,19 @@ jobs:
         run: node scripts/record-pages-deployment.js
 
       - name: Record successful video publication
-        if: success() && inputs.publication_id != ''
+        if: success() && inputs.publication_id != '' && inputs.publication_kind != 'image'
         uses: actions/upload-artifact@v4
         with:
           name: video-publication-result
+          path: .deployment/result/publication-result.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Record successful image publication
+        if: success() && inputs.publication_id != '' && inputs.publication_kind == 'image'
+        uses: actions/upload-artifact@v4
+        with:
+          name: image-publication-result
           path: .deployment/result/publication-result.json
           if-no-files-found: error
           retention-days: 30

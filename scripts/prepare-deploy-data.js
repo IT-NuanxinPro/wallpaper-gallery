@@ -12,11 +12,13 @@ export { validateDeploymentSnapshot } from './lib/deploymentSnapshot.js'
 
 const SHA = /^[a-f0-9]{40}$/
 
-export async function prepareDeploymentData({ repository = 'IT-NuanxinPro/nuanXinProPic', branch = 'main', token, outputDir = 'public/data', publicationId = '', minimumDataRef = '', frontendSha = '', runId = '', runAttempt = '', fetchImpl = fetch } = {}) {
+export async function prepareDeploymentData({ repository = 'IT-NuanxinPro/nuanXinProPic', branch = 'main', token, outputDir = 'public/data', publicationId = '', publicationKind = 'video', minimumDataRef = '', frontendSha = '', runId = '', runAttempt = '', fetchImpl = fetch } = {}) {
   if (!/^[\w.-]+\/[\w.-]+$/.test(repository))
     throw new Error('图床仓库配置无效')
   if (!!publicationId !== !!minimumDataRef || (minimumDataRef && !SHA.test(minimumDataRef)))
     throw new Error('publication_id与minimum_data_ref必须同时提供，且最低版本必须为完整SHA')
+  if (!['video', 'image'].includes(publicationKind))
+    throw new Error('发布类型必须为video或image')
   const base = `https://api.github.com/repos/${repository}`
   async function request(route) {
     const response = await fetchImpl(`${base}${route}`, { headers: { 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'wallpaper-gallery-data-snapshot', ...(token ? { Authorization: `Bearer ${token}` } : {}) } })
@@ -37,12 +39,14 @@ export async function prepareDeploymentData({ repository = 'IT-NuanxinPro/nuanXi
   const tree = await request(`/git/trees/${commit.tree.sha}?recursive=1`)
   if (tree.truncated || !Array.isArray(tree.tree))
     throw new Error('图床目录不完整，拒绝部分数据部署')
-  const entries = tree.tree.filter(item => item.type === 'blob' && item.path.endsWith('.json') && (item.path.startsWith('data/') || item.path.startsWith('bing/meta/') || item.path === 'metadata/video.json'))
+  const metadataPaths = publicationKind === 'image' && publicationId ? ['metadata/desktop.json', 'metadata/mobile.json', 'metadata/avatar.json'] : ['metadata/video.json']
+  const entries = tree.tree.filter(item => item.type === 'blob' && item.path.endsWith('.json') && (item.path.startsWith('data/') || item.path.startsWith('bing/meta/') || metadataPaths.includes(item.path)))
     .sort((left, right) => Number(left.path.startsWith('bing/meta/')) - Number(right.path.startsWith('bing/meta/')) || left.path.localeCompare(right.path))
   const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'gallery-deploy-data-'))
   const staged = path.join(temporary, 'data')
   fs.mkdirSync(staged)
   let videoMetadata
+  const imageMetadata = {}
   try {
     for (const entry of entries) {
       const segments = entry.path.split('/')
@@ -60,6 +64,10 @@ export async function prepareDeploymentData({ repository = 'IT-NuanxinPro/nuanXi
         videoMetadata = value
         continue
       }
+      if (metadataPaths.includes(entry.path)) {
+        imageMetadata[path.basename(entry.path, '.json')] = value
+        continue
+      }
       const relative = entry.path.startsWith('bing/meta/') ? `bing/${entry.path.slice('bing/meta/'.length)}` : entry.path.slice('data/'.length)
       const target = path.join(staged, relative)
       fs.mkdirSync(path.dirname(target), { recursive: true })
@@ -68,7 +76,7 @@ export async function prepareDeploymentData({ repository = 'IT-NuanxinPro/nuanXi
     // bing/meta 是Bing权威源，不允许缺失后悄悄沿用data/bing旧副本。
     if (!entries.some(item => item.path === 'bing/meta/index.json'))
       throw new Error('图床快照缺少bing/meta/index.json')
-    const validation = validateDeploymentSnapshot(staged, { publicationId, videoMetadata })
+    const validation = validateDeploymentSnapshot(staged, { publicationId, publicationKind, videoMetadata, imageMetadata })
     const tags = await request('/tags?per_page=100')
     const cdnVersion = tags.find(item => /^v\d+\.\d+\.\d+(?:[-+][A-Za-z0-9.-]+)?$/.test(item.name))?.name
     if (!cdnVersion)
@@ -92,13 +100,13 @@ export async function prepareDeploymentData({ repository = 'IT-NuanxinPro/nuanXi
     if (existed)
       fs.rmSync(backup, { recursive: true, force: true })
     const marker = `gallery-data:${dataSha}:run:${runId}:attempt:${runAttempt}`
-    return { dataSha, cdnVersion, marker, publicationId, minimumDataRef, frontendSha, totals: validation.totals }
+    return { dataSha, cdnVersion, marker, publicationId, publicationKind, minimumDataRef, frontendSha, totals: validation.totals }
   }
   finally { fs.rmSync(temporary, { recursive: true, force: true }) }
 }
 
 async function main() {
-  const result = await prepareDeploymentData({ repository: process.env.VIDEO_DATA_REPOSITORY || 'IT-NuanxinPro/nuanXinProPic', token: process.env.GITHUB_TOKEN, publicationId: process.env.PUBLICATION_ID || '', minimumDataRef: process.env.MINIMUM_DATA_REF || '', frontendSha: process.env.FRONTEND_SHA || '', runId: process.env.GITHUB_RUN_ID || '', runAttempt: process.env.GITHUB_RUN_ATTEMPT || '' })
+  const result = await prepareDeploymentData({ repository: process.env.VIDEO_DATA_REPOSITORY || 'IT-NuanxinPro/nuanXinProPic', token: process.env.GITHUB_TOKEN, publicationId: process.env.PUBLICATION_ID || '', publicationKind: process.env.PUBLICATION_KIND || 'video', minimumDataRef: process.env.MINIMUM_DATA_REF || '', frontendSha: process.env.FRONTEND_SHA || '', runId: process.env.GITHUB_RUN_ID || '', runAttempt: process.env.GITHUB_RUN_ATTEMPT || '' })
   fs.mkdirSync('.deployment', { recursive: true })
   fs.writeFileSync('.deployment/snapshot.json', `${JSON.stringify(result, null, 2)}\n`)
   if (process.env.GITHUB_OUTPUT)

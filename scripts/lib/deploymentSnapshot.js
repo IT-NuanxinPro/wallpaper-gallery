@@ -152,10 +152,50 @@ function validatePublication(publicationId, metadata, videos) {
   }
 }
 
-export function validateDeploymentSnapshot(dataDir, { publicationId, videoMetadata } = {}) {
+function validateImagePublication(publicationId, metadata, series) {
+  if (!/^[A-Z0-9-]{1,100}$/i.test(publicationId))
+    throw new Error('图片批次发布标识无效')
+  const names = ['desktop', 'mobile', 'avatar']
+  const expected = names.flatMap((name) => {
+    if (!metadata?.[name]?.images || Array.isArray(metadata[name].images))
+      throw new Error(`部署快照缺少图片元数据：${name}`)
+    return Object.entries(metadata[name].images).filter(([, item]) => item.batchId === publicationId).map(([key, source]) => ({ name, key, source }))
+  })
+  const expectedCount = expected[0]?.source.batchSize
+  const published = names.flatMap(name => series[name]).filter(item => item.batchId === publicationId)
+  if (!Number.isInteger(expectedCount) || expectedCount < 1 || expectedCount > 100 || expected.length !== expectedCount || published.length !== expectedCount || expected.some(({ source }) => source.batchSize !== expectedCount) || new Set(expected.map(({ source }) => source.fileId)).size !== expectedCount)
+    throw new Error('图片批次清单数量不完整或文件标识重复')
+  const byPath = new Map(published.map(item => [decodeURIComponent(item.path).replace(/^\//, ''), item]))
+  for (const { name, key, source } of expected) {
+    const item = byPath.get(key)
+    if (!key.startsWith(`wallpaper/${name}/`) || !item || !/^[\w-]{1,100}$/.test(source.fileId || '') || !/^[a-f0-9]{64}$/.test(source.sha256 || '') || item.sha !== source.sha256 || !Number.isFinite(Date.parse(source.createdAt)))
+      throw new Error('图片批次资产与冻结元数据不一致')
+    for (const field of ['id', 'batchId', 'batchSize', 'fileId', 'filename', 'size', 'createdAt', 'resolution', 'category', 'subcategory', 'cdnTag']) {
+      if (!isDeepStrictEqual(item[field], source[field]))
+        throw new Error(`图片批次审核字段与冻结元数据不一致：${field}`)
+    }
+    if (String(item.format).toLowerCase() !== String(source.format).toLowerCase())
+      throw new Error('图片批次解码格式与冻结元数据不一致')
+    for (const [field, fallback] of [['displayTitle', ''], ['description', ''], ['keywords', []]]) {
+      if (!isDeepStrictEqual(item[field], source.ai?.[field] ?? fallback))
+        throw new Error(`图片批次AI审核字段与冻结元数据不一致：${field}`)
+    }
+    const tail = key.slice('wallpaper/'.length).replace(/\.[^/.]+$/, '.webp')
+    if (decodeURIComponent(item.thumbnailPath || '') !== `/thumbnail/${tail}` || (name !== 'avatar' && decodeURIComponent(item.previewPath || '') !== `/preview/${tail}`))
+      throw new Error('图片批次预览或缩略图路径不匹配')
+  }
+}
+
+export function validateDeploymentSnapshot(dataDir, { publicationId, publicationKind = 'video', videoMetadata, imageMetadata } = {}) {
+  if (!['video', 'image'].includes(publicationKind))
+    throw new Error('发布类型无效')
   const series = Object.fromEntries(STANDARD_SERIES.map(name => [name, validateStandard(dataDir, name)]))
   series.bing = validateBing(dataDir)
-  if (publicationId)
-    validatePublication(publicationId, videoMetadata, series.video)
+  if (publicationId) {
+    if (publicationKind === 'image')
+      validateImagePublication(publicationId, imageMetadata, series)
+    else
+      validatePublication(publicationId, videoMetadata, series.video)
+  }
   return { totals: Object.fromEntries(Object.entries(series).map(([name, items]) => [name, items.length])), series }
 }

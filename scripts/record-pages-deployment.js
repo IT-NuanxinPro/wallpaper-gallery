@@ -35,10 +35,12 @@ export async function resolvePagesDeployment({ accountId, projectName, token, ma
   throw new Error('尚未找到与本次前端、数据和Actions运行完全匹配的成功Pages部署')
 }
 
-export function writePublicationResult({ publicationId, minimumDataRef, dataSha, pagesDeployment, marker, frontendSha, outputDir = '.deployment/result' } = {}) {
+export function writePublicationResult({ publicationId, publicationKind = 'video', minimumDataRef, dataSha, pagesDeployment, marker, frontendSha, outputDir = '.deployment/result' } = {}) {
+  if (!['video', 'image'].includes(publicationKind))
+    throw new Error('发布类型无效')
   if (!/^[A-Z0-9-]{1,100}$/i.test(publicationId || '') || !/^[a-f0-9]{40}$/.test(minimumDataRef || '') || !/^[a-f0-9]{40}$/.test(dataSha || '') || !matchesDeployment(pagesDeployment, marker, frontendSha) || pagesDeployment.latest_stage?.name !== 'deploy' || pagesDeployment.latest_stage.status !== 'success' || !/^[\w-]{1,100}$/.test(pagesDeployment.id || ''))
     throw new Error('Pages发布结果无效或与本次数据快照不匹配')
-  const result = { publicationId, minimumDataRef, dataSha, pagesDeploymentId: pagesDeployment.id }
+  const result = { ...(publicationKind === 'image' ? { publicationKind } : {}), publicationId, minimumDataRef, dataSha, pagesDeploymentId: pagesDeployment.id }
   fs.mkdirSync(outputDir, { recursive: true })
   fs.writeFileSync(path.join(outputDir, 'publication-result.json'), `${JSON.stringify(result, null, 2)}\n`)
   return result

@@ -145,7 +145,7 @@ describe('真实Pages部署关联', () => {
   })
 })
 
-function githubFixture(root, { comparison = 'ahead', omit = '', corruptBingCopy = false } = {}) {
+function githubFixture(root, { comparison = 'ahead', omit = '', corruptBingCopy = false, imageMetadata } = {}) {
   const files = new Map()
   function walk(directory, relative = '') {
     for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
@@ -156,6 +156,7 @@ function githubFixture(root, { comparison = 'ahead', omit = '', corruptBingCopy 
   }
   walk(root)
   files.set('metadata/video.json', Buffer.from(JSON.stringify({ images: { 'wallpaper/video/topic/one.mp4': { jobId: 'job-1', publicationId: 'pub-1', publicationJobCount: 1, sha256: 'a'.repeat(64) } } })))
+  for (const [series, metadata] of Object.entries(imageMetadata || {})) files.set(`metadata/${series}.json`, Buffer.from(JSON.stringify(metadata)))
   if (corruptBingCopy) files.set('data/bing/index.json', Buffer.from('{"total":0}'))
   const blobs = new Map()
   const tree = []
@@ -238,5 +239,81 @@ describe('部署工作流边界', () => {
     expect(source.indexOf('- name: Build')).toBeLessThan(source.indexOf('- name: Sync wallpaper assets'))
     expect(source).toContain("inputs.publication_id && 'upsert-only' || 'mark-missing'")
     expect(source).toContain('video-publication-result')
+  })
+})
+
+function imageSnapshot(root) {
+  snapshot(root)
+  const metadata = { desktop: { images: {} }, mobile: { images: {} }, avatar: { images: {} } }
+  for (const [index, series] of ['desktop', 'mobile'].entries()) {
+    const name = `${series}-batch-file-${index}.jpg`
+    const source = { id: `${series}-batch-1-file-${index}`, batchId: 'batch-1', batchSize: 2, fileId: `file-${index}`, filename: name, category: 'topic', subcategory: 'landscape', createdAt: '2026-12-11T01:00:00.000Z', size: 42, sha256: 'a'.repeat(64), format: 'jpeg', resolution: { width: 1920, height: 1080, type: '16:9' }, ai: { displayTitle: '山景', description: '已审核描述', keywords: ['雪山'] }, cdnTag: 'v0.0.0-schedule-batch-1' }
+    const key = `wallpaper/${series}/topic/landscape/${name}`
+    const { ai, sha256, ...publicSource } = source
+    const item = { ...publicSource, path: `/${key}`, thumbnailPath: `/thumbnail/${series}/topic/landscape/${name.replace('.jpg', '.webp')}`, previewPath: `/preview/${series}/topic/landscape/${name.replace('.jpg', '.webp')}`, format: 'JPEG', sha: sha256, displayTitle: ai.displayTitle, description: ai.description, keywords: ai.keywords, tags: ['topic', 'landscape', '雪山'] }
+    metadata[series].images[key] = source
+    for (const file of [`${series}.json`, `${series}/topic.json`, `${series}/latest.json`]) write(root, file, envelope([item]))
+  }
+  return metadata
+}
+
+function changeImage(root, series, update) {
+  for (const file of [`${series}.json`, `${series}/topic.json`, `${series}/latest.json`]) {
+    const records = JSON.parse(awaitDecode(JSON.parse(fs.readFileSync(path.join(root, file))).blob))
+    update(records[0])
+    write(root, file, envelope(records))
+  }
+}
+
+describe('预约图片部署验收', () => {
+  it('同批跨桌面和手机的完整冻结清单通过，历史数据保持原样', () => {
+    const root = fixture(); const imageMetadata = imageSnapshot(root)
+    const result = validateDeploymentSnapshot(root, { publicationKind: 'image', publicationId: 'batch-1', imageMetadata })
+    expect(result.totals).toEqual({ desktop: 1, mobile: 1, avatar: 1, video: 1, bing: 1 })
+    expect(result.series.desktop[0].createdAt).toBe('2026-12-11T01:00:00.000Z')
+    expect(result.series.avatar[0].filename).toBe('one.mp4')
+  })
+  it('图片元数据缺系列或批次文件少一张时拒绝整个快照', () => {
+    const root = fixture(); const imageMetadata = imageSnapshot(root)
+    delete imageMetadata.avatar
+    expect(() => validateDeploymentSnapshot(root, { publicationKind: 'image', publicationId: 'batch-1', imageMetadata })).toThrow(/图片|元数据/)
+    imageMetadata.avatar = { images: {} }; imageMetadata.mobile.images = {}
+    expect(() => validateDeploymentSnapshot(root, { publicationKind: 'image', publicationId: 'batch-1', imageMetadata })).toThrow(/完整|数量/)
+  })
+  it.each([
+    ['sha', 'b'.repeat(64)], ['fileId', 'another-file'], ['createdAt', '2026-12-12T01:00:00.000Z'],
+    ['displayTitle', '未经审核标题'], ['description', '未经审核描述'], ['resolution', { width: 1, height: 1 }],
+    ['thumbnailPath', '/thumbnail/desktop/topic/wrong.webp'], ['previewPath', '/preview/desktop/topic/wrong.webp'],
+  ])('完整公开目录的%s被替换时仍拒绝，与冻结元数据比较', (field, value) => {
+    const root = fixture(); const imageMetadata = imageSnapshot(root)
+    changeImage(root, 'desktop', item => { item[field] = value })
+    expect(() => validateDeploymentSnapshot(root, { publicationKind: 'image', publicationId: 'batch-1', imageMetadata })).toThrow(/图片|批次/)
+  })
+  it('不接受伪造的额外批次公开条目，也不接受跨系列重复fileId', () => {
+    const root = fixture(); const imageMetadata = imageSnapshot(root)
+    changeImage(root, 'avatar', item => { item.batchId = 'batch-1' })
+    expect(() => validateDeploymentSnapshot(root, { publicationKind: 'image', publicationId: 'batch-1', imageMetadata })).toThrow(/图片|批次/)
+    const repaired = imageSnapshot(root)
+    Object.values(repaired.mobile.images)[0].fileId = 'file-0'
+    changeImage(root, 'mobile', item => { item.fileId = 'file-0' })
+    expect(() => validateDeploymentSnapshot(root, { publicationKind: 'image', publicationId: 'batch-1', imageMetadata: repaired })).toThrow(/图片|批次/)
+  })
+  it('固定最新HEAD读取三个图片元数据后验收，不下载原图', async () => {
+    const root = fixture(); const imageMetadata = imageSnapshot(root); const output = fixture()
+    const github = githubFixture(root, { imageMetadata })
+    const result = await prepareDeploymentData({ repository: 'owner/pictures', publicationKind: 'image', publicationId: 'batch-1', minimumDataRef: 'a'.repeat(40), outputDir: output, fetchImpl: github.fetchImpl })
+    expect(result.publicationKind).toBe('image'); expect(result.dataSha).toBe('c'.repeat(40))
+    expect(github.requested).not.toContain('/git/blobs/never-download-media')
+    expect(fs.existsSync(path.join(output, 'metadata'))).toBe(false)
+  })
+  it('错误发布类型在任何远端请求或覆盖前被拒绝', async () => {
+    const fetchImpl = vi.fn()
+    await expect(prepareDeploymentData({ publicationKind: 'unknown', fetchImpl })).rejects.toThrow(/类型/)
+    expect(fetchImpl).not.toHaveBeenCalled()
+  })
+  it('图片成功回执包含publicationKind，视频旧格式保持不变', () => {
+    const deployment = { id: 'pages-image-id', environment: 'production', deployment_trigger: { metadata: { branch: 'main', commit_hash: 'f'.repeat(40), commit_message: 'image-marker' } }, latest_stage: { name: 'deploy', status: 'success' } }
+    const result = writePublicationResult({ publicationKind: 'image', publicationId: 'batch-1', minimumDataRef: 'a'.repeat(40), dataSha: 'b'.repeat(40), pagesDeployment: deployment, marker: 'image-marker', frontendSha: 'f'.repeat(40), outputDir: fixture() })
+    expect(result).toEqual({ publicationKind: 'image', publicationId: 'batch-1', minimumDataRef: 'a'.repeat(40), dataSha: 'b'.repeat(40), pagesDeploymentId: 'pages-image-id' })
   })
 })
