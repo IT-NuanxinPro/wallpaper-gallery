@@ -5,8 +5,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # 每天北京时间凌晨 02:00 自动运行一次 (UTC 18:00)
-    - cron: '0 18 * * *'
+    # 每天北京时间 03:47（UTC 前一天 19:47），在图床计划同步后 90 分钟部署
+    - cron: '47 19 * * *'
   workflow_dispatch:
     inputs:
       publication_id:
