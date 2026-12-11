@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T07:05:24.361Z",
+  "generatedAt": "2026-12-11T08:40:15.806Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-11T07:05:24.361Z",
+  "windowStart": "2026-09-12T08:40:15.806Z",
   "series": "video",
   "total": 124,
   "tags": [
     {
       "tag": "desktop",
-      "score": 21.589044,
-      "views": 401,
+      "score": 21.166114,
+      "views": 421,
       "downloads": 87,
       "wallpaperCount": 24,
       "latestCreatedAt": "2026-11-17T02:51:43.318Z",
@@ -41,8 +41,8 @@
     },
     {
       "tag": "动漫",
-      "score": 14.381758,
-      "views": 280,
+      "score": 14.127398,
+      "views": 299,
       "downloads": 45,
       "wallpaperCount": 16,
       "latestCreatedAt": "2026-11-17T02:51:43.318Z",
@@ -74,8 +74,8 @@
     },
     {
       "tag": "二次元",
-      "score": 6.3226,
-      "views": 118,
+      "score": 6.232024,
+      "views": 131,
       "downloads": 17,
       "wallpaperCount": 7,
       "latestCreatedAt": "2026-11-16T02:12:51.034Z",
@@ -92,11 +92,11 @@
           "cdnTag": "v1.5.7"
         },
         {
-          "thumbnail": "/thumbnail/video/desktop/动漫/%E5%86%B7%E8%89%B3%E9%BB%91%E5%8F%91%E5%BC%82%E7%9E%B3%E5%B0%91%E5%A5%B3%E9%9D%A2%E9%83%A8%E7%89%B9%E5%86%99-035a7208.webp",
+          "thumbnail": "/thumbnail/video/desktop/动漫/%E7%B2%89%E7%B4%AB%E6%98%9F%E7%9C%B8%E5%B0%91%E5%A5%B3%E9%9A%94%E5%88%80%E5%87%9D%E6%9C%9B-7c55aa42.webp",
           "cdnTag": ""
         },
         {
-          "thumbnail": "/thumbnail/video/desktop/动漫/%E7%B2%89%E7%B4%AB%E6%98%9F%E7%9C%B8%E5%B0%91%E5%A5%B3%E9%9A%94%E5%88%80%E5%87%9D%E6%9C%9B-7c55aa42.webp",
+          "thumbnail": "/thumbnail/video/desktop/动漫/%E5%86%B7%E8%89%B3%E9%BB%91%E5%8F%91%E5%BC%82%E7%9E%B3%E5%B0%91%E5%A5%B3%E9%9D%A2%E9%83%A8%E7%89%B9%E5%86%99-035a7208.webp",
           "cdnTag": ""
         },
         {
@@ -107,8 +107,8 @@
     },
     {
       "tag": "蓝发少女",
-      "score": 4.639838,
-      "views": 87,
+      "score": 4.555202,
+      "views": 92,
       "downloads": 27,
       "wallpaperCount": 5,
       "latestCreatedAt": "2026-11-17T02:51:43.318Z",
@@ -140,8 +140,8 @@
     },
     {
       "tag": "国风",
-      "score": 4.39749,
-      "views": 62,
+      "score": 4.297271,
+      "views": 63,
       "downloads": 21,
       "wallpaperCount": 5,
       "latestCreatedAt": "2026-11-12T13:52:17.119Z",
@@ -173,8 +173,8 @@
     },
     {
       "tag": "三维国风",
-      "score": 3.617919,
-      "views": 51,
+      "score": 3.536664,
+      "views": 52,
       "downloads": 21,
       "wallpaperCount": 4,
       "latestCreatedAt": "2026-11-12T13:52:17.119Z",
@@ -202,8 +202,8 @@
     },
     {
       "tag": "大肥鱼",
-      "score": 2.933199,
-      "views": 72,
+      "score": 2.903697,
+      "views": 82,
       "downloads": 0,
       "wallpaperCount": 3,
       "latestCreatedAt": "2026-11-17T02:51:43.318Z",
@@ -227,8 +227,8 @@
     },
     {
       "tag": "眼部特写",
-      "score": 2.629347,
-      "views": 40,
+      "score": 2.5731,
+      "views": 41,
       "downloads": 11,
       "wallpaperCount": 3,
       "latestCreatedAt": "2026-11-12 17:33:27",
@@ -252,8 +252,8 @@
     },
     {
       "tag": "蓝色眼眸",
-      "score": 2.050638,
-      "views": 51,
+      "score": 2.013792,
+      "views": 54,
       "downloads": 22,
       "wallpaperCount": 2,
       "latestCreatedAt": "2026-11-17T02:51:43.318Z",
@@ -273,8 +273,8 @@
     },
     {
       "tag": "萌系",
-      "score": 1.95797,
-      "views": 47,
+      "score": 1.923379,
+      "views": 50,
       "downloads": 0,
       "wallpaperCount": 2,
       "latestCreatedAt": "2026-11-17T02:51:43.318Z",
@@ -294,7 +294,7 @@
     },
     {
       "tag": "暗色背景",
-      "score": 1.926186,
+      "score": 1.879329,
       "views": 40,
       "downloads": 16,
       "wallpaperCount": 2,
@@ -315,7 +315,7 @@
     },
     {
       "tag": "幻想",
-      "score": 1.900876,
+      "score": 1.854635,
       "views": 41,
       "downloads": 22,
       "wallpaperCount": 2,
@@ -336,8 +336,8 @@
     },
     {
       "tag": "古风少女",
-      "score": 1.815271,
-      "views": 27,
+      "score": 1.777868,
+      "views": 28,
       "downloads": 12,
       "wallpaperCount": 2,
       "latestCreatedAt": "2026-11-12T13:52:17.119Z",
@@ -357,7 +357,7 @@
     },
     {
       "tag": "黑发少女",
-      "score": 1.797928,
+      "score": 1.754191,
       "views": 30,
       "downloads": 10,
       "wallpaperCount": 2,
@@ -378,7 +378,7 @@
     },
     {
       "tag": "花饰",
-      "score": 1.796672,
+      "score": 1.752966,
       "views": 28,
       "downloads": 7,
       "wallpaperCount": 2,
@@ -399,7 +399,7 @@
     },
     {
       "tag": "IP形象",
-      "score": 1.781513,
+      "score": 1.738175,
       "views": 27,
       "downloads": 6,
       "wallpaperCount": 2,
@@ -420,8 +420,8 @@
     },
     {
       "tag": "回眸",
-      "score": 1.759907,
-      "views": 33,
+      "score": 1.725035,
+      "views": 34,
       "downloads": 9,
       "wallpaperCount": 2,
       "latestCreatedAt": "2026-11-12T13:52:17.119Z",
@@ -441,8 +441,8 @@
     },
     {
       "tag": "梦幻",
-      "score": 1.647016,
-      "views": 29,
+      "score": 1.618237,
+      "views": 31,
       "downloads": 0,
       "wallpaperCount": 2,
       "latestCreatedAt": "2026-11-12 17:33:27",
@@ -462,7 +462,7 @@
     },
     {
       "tag": "粉色花瓣",
-      "score": 1.047204,
+      "score": 1.02173,
       "views": 25,
       "downloads": 22,
       "wallpaperCount": 1,
@@ -479,7 +479,7 @@
     },
     {
       "tag": "剑刃",
-      "score": 1.047204,
+      "score": 1.02173,
       "views": 25,
       "downloads": 22,
       "wallpaperCount": 1,
@@ -496,7 +496,7 @@
     },
     {
       "tag": "近景",
-      "score": 1.047204,
+      "score": 1.02173,
       "views": 25,
       "downloads": 22,
       "wallpaperCount": 1,
@@ -513,7 +513,7 @@
     },
     {
       "tag": "蓝色光效",
-      "score": 1.047204,
+      "score": 1.02173,
       "views": 25,
       "downloads": 22,
       "wallpaperCount": 1,
@@ -530,7 +530,7 @@
     },
     {
       "tag": "橙黄眼睛",
-      "score": 1.028284,
+      "score": 1.00327,
       "views": 32,
       "downloads": 15,
       "wallpaperCount": 1,
@@ -547,7 +547,7 @@
     },
     {
       "tag": "黑猫",
-      "score": 1.028284,
+      "score": 1.00327,
       "views": 32,
       "downloads": 15,
       "wallpaperCount": 1,
@@ -564,7 +564,7 @@
     },
     {
       "tag": "蓝色背景",
-      "score": 1.028284,
+      "score": 1.00327,
       "views": 32,
       "downloads": 15,
       "wallpaperCount": 1,
@@ -581,7 +581,7 @@
     },
     {
       "tag": "猫爪",
-      "score": 1.028284,
+      "score": 1.00327,
       "views": 32,
       "downloads": 15,
       "wallpaperCount": 1,
@@ -598,7 +598,7 @@
     },
     {
       "tag": "毛茸茸",
-      "score": 1.028284,
+      "score": 1.00327,
       "views": 32,
       "downloads": 15,
       "wallpaperCount": 1,
@@ -615,7 +615,7 @@
     },
     {
       "tag": "萌宠",
-      "score": 1.028284,
+      "score": 1.00327,
       "views": 32,
       "downloads": 15,
       "wallpaperCount": 1,
@@ -632,7 +632,7 @@
     },
     {
       "tag": "探头",
-      "score": 1.028284,
+      "score": 1.00327,
       "views": 32,
       "downloads": 15,
       "wallpaperCount": 1,
@@ -649,8 +649,8 @@
     },
     {
       "tag": "脸部特写",
-      "score": 1.003433,
-      "views": 26,
+      "score": 0.992063,
+      "views": 29,
       "downloads": 0,
       "wallpaperCount": 1,
       "latestCreatedAt": "2026-11-17T02:51:43.318Z",
@@ -666,8 +666,8 @@
     },
     {
       "tag": "鲸鱼元素",
-      "score": 0.975229,
-      "views": 25,
+      "score": 0.980318,
+      "views": 32,
       "downloads": 0,
       "wallpaperCount": 1,
       "latestCreatedAt": "2026-11-16T02:12:51.034Z",
@@ -683,8 +683,8 @@
     },
     {
       "tag": "女仆装",
-      "score": 0.975229,
-      "views": 25,
+      "score": 0.980318,
+      "views": 32,
       "downloads": 0,
       "wallpaperCount": 1,
       "latestCreatedAt": "2026-11-16T02:12:51.034Z",
@@ -700,8 +700,8 @@
     },
     {
       "tag": "暖阳卧室",
-      "score": 0.975229,
-      "views": 25,
+      "score": 0.980318,
+      "views": 32,
       "downloads": 0,
       "wallpaperCount": 1,
       "latestCreatedAt": "2026-11-16T02:12:51.034Z",
@@ -717,7 +717,7 @@
     },
     {
       "tag": "粉紫侧光",
-      "score": 0.975002,
+      "score": 0.951284,
       "views": 18,
       "downloads": 10,
       "wallpaperCount": 1,
@@ -734,7 +734,7 @@
     },
     {
       "tag": "红色眼睛",
-      "score": 0.975002,
+      "score": 0.951284,
       "views": 18,
       "downloads": 10,
       "wallpaperCount": 1,
@@ -751,7 +751,7 @@
     },
     {
       "tag": "心形瞳孔",
-      "score": 0.975002,
+      "score": 0.951284,
       "views": 18,
       "downloads": 10,
       "wallpaperCount": 1,
@@ -768,7 +768,7 @@
     },
     {
       "tag": "黑发",
-      "score": 0.971548,
+      "score": 0.947914,
       "views": 21,
       "downloads": 9,
       "wallpaperCount": 1,
@@ -785,7 +785,7 @@
     },
     {
       "tag": "蓝色光斑",
-      "score": 0.971548,
+      "score": 0.947914,
       "views": 21,
       "downloads": 9,
       "wallpaperCount": 1,
@@ -802,7 +802,7 @@
     },
     {
       "tag": "银饰",
-      "score": 0.971548,
+      "score": 0.947914,
       "views": 21,
       "downloads": 9,
       "wallpaperCount": 1,
@@ -819,7 +819,7 @@
     },
     {
       "tag": "角色挂饰",
-      "score": 0.954536,
+      "score": 0.931316,
       "views": 21,
       "downloads": 0,
       "wallpaperCount": 1,
