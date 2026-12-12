@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-11T08:40:00.867Z",
+  "exportedAt": "2026-12-12T08:57:36.454Z",
   "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
   "weekStart": "2026-12-07",
   "monthStart": "2026-12-01",
@@ -35656,13 +35656,13 @@
       "asset_key": "bing:bing-2026-12-01.jpg",
       "image_id": "bing-2026-12-01.jpg",
       "legacy_ambiguous": false,
-      "views": 4,
+      "views": 5,
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 4,
+      "month_views": 5,
       "month_downloads": 1
     },
     {
@@ -35760,13 +35760,13 @@
       "asset_key": "bing:bing-2026-12-10.jpg",
       "image_id": "bing-2026-12-10.jpg",
       "legacy_ambiguous": false,
-      "views": 1,
+      "views": 2,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 2,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 2,
       "month_downloads": 0
     },
     {
