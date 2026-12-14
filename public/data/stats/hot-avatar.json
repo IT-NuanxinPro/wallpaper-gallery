@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-13T07:02:37.862Z",
+  "exportedAt": "2026-12-14T07:10:29.972Z",
   "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
-  "weekStart": "2026-12-07",
+  "weekStart": "2026-12-14",
   "monthStart": "2026-12-01",
   "rowCount": 685,
   "items": [
@@ -404,7 +404,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
@@ -456,7 +456,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 2,
       "month_downloads": 0
@@ -1977,8 +1977,8 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
-      "week_downloads": 1,
+      "week_views": 0,
+      "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 1
     },
@@ -2770,7 +2770,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 2,
       "month_downloads": 0
@@ -2783,7 +2783,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
@@ -2822,7 +2822,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
@@ -3186,7 +3186,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
@@ -4599,14 +4599,14 @@
       "asset_key": "avatar:path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E7%8C%AB%E5%92%8C%E8%80%81%E9%BC%A0/%E6%B1%A4%E5%A7%86%E6%8D%82%E8%84%B8.jpg",
       "image_id": "path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E7%8C%AB%E5%92%8C%E8%80%81%E9%BC%A0/%E6%B1%A4%E5%A7%86%E6%8D%82%E8%84%B8.jpg",
       "legacy_ambiguous": false,
-      "views": 10,
-      "downloads": 8,
+      "views": 11,
+      "downloads": 9,
       "likes": 0,
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 0,
-      "month_downloads": 0
+      "month_views": 1,
+      "month_downloads": 1
     },
     {
       "asset_key": "avatar:path:/wallpaper/avatar/%E5%8A%A8%E6%BC%AB/%E7%8C%AB%E5%92%8C%E8%80%81%E9%BC%A0/640%20(7).png",
@@ -4837,7 +4837,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
@@ -6358,7 +6358,7 @@
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
@@ -7268,7 +7268,7 @@
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
@@ -8577,14 +8577,14 @@
       "asset_key": "avatar:path:/wallpaper/avatar/IP%E5%BD%A2%E8%B1%A1/%E9%80%9A%E7%94%A8/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-02-09_165356_641.jpg",
       "image_id": "path:/wallpaper/avatar/IP%E5%BD%A2%E8%B1%A1/%E9%80%9A%E7%94%A8/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-02-09_165356_641.jpg",
       "legacy_ambiguous": false,
-      "views": 0,
-      "downloads": 0,
+      "views": 1,
+      "downloads": 1,
       "likes": 0,
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 0,
-      "month_downloads": 0
+      "month_views": 1,
+      "month_downloads": 1
     },
     {
       "asset_key": "avatar:path:/wallpaper/avatar/IP%E5%BD%A2%E8%B1%A1/%E9%80%9A%E7%94%A8/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102015_106.png",
