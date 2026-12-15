@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-14T07:10:29.972Z",
+  "exportedAt": "2026-12-15T13:28:24.957Z",
   "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
   "weekStart": "2026-12-14",
   "monthStart": "2026-12-01",
-  "rowCount": 2757,
+  "rowCount": 2758,
   "items": [
     {
       "asset_key": "bing:2025-12-30.jpg",
@@ -35721,26 +35721,26 @@
       "asset_key": "bing:bing-2026-12-07.jpg",
       "image_id": "bing-2026-12-07.jpg",
       "legacy_ambiguous": false,
-      "views": 3,
+      "views": 4,
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 3,
+      "month_views": 4,
       "month_downloads": 1
     },
     {
       "asset_key": "bing:bing-2026-12-08.jpg",
       "image_id": "bing-2026-12-08.jpg",
       "legacy_ambiguous": false,
-      "views": 2,
+      "views": 3,
       "downloads": 2,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 2,
+      "month_views": 3,
       "month_downloads": 2
     },
     {
@@ -35806,6 +35806,19 @@
       "week_views": 1,
       "week_downloads": 0,
       "month_views": 2,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "bing:bing-2026-12-14.jpg",
+      "image_id": "bing-2026-12-14.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
