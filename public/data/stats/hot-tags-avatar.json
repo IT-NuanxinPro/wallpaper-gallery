@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T21:32:00.350Z",
+  "generatedAt": "2026-12-18T21:18:59.186Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-18T21:32:00.350Z",
+  "windowStart": "2026-09-19T21:18:59.186Z",
   "series": "avatar",
   "total": 163,
   "tags": [
     {
       "tag": "人像",
-      "score": 18.700199,
+      "score": 18.276903,
       "views": 77,
       "downloads": 31,
       "wallpaperCount": 78,
@@ -41,7 +41,7 @@
     },
     {
       "tag": "甜妹",
-      "score": 11.050489,
+      "score": 10.800351,
       "views": 39,
       "downloads": 13,
       "wallpaperCount": 48,
@@ -74,7 +74,7 @@
     },
     {
       "tag": "IP形象",
-      "score": 5.104801,
+      "score": 4.98925,
       "views": 19,
       "downloads": 3,
       "wallpaperCount": 12,
@@ -107,7 +107,7 @@
     },
     {
       "tag": "水豚噜噜",
-      "score": 4.1565,
+      "score": 4.062414,
       "views": 15,
       "downloads": 3,
       "wallpaperCount": 8,
@@ -140,7 +140,7 @@
     },
     {
       "tag": "阳光",
-      "score": 3.901401,
+      "score": 3.813089,
       "views": 11,
       "downloads": 5,
       "wallpaperCount": 17,
@@ -173,7 +173,7 @@
     },
     {
       "tag": "氛围感",
-      "score": 3.715168,
+      "score": 3.631072,
       "views": 21,
       "downloads": 12,
       "wallpaperCount": 14,
@@ -206,7 +206,7 @@
     },
     {
       "tag": "微笑",
-      "score": 3.527196,
+      "score": 3.447355,
       "views": 12,
       "downloads": 5,
       "wallpaperCount": 15,
@@ -239,7 +239,7 @@
     },
     {
       "tag": "温柔",
-      "score": 3.279885,
+      "score": 3.205642,
       "views": 10,
       "downloads": 3,
       "wallpaperCount": 14,
@@ -272,7 +272,7 @@
     },
     {
       "tag": "微信图片",
-      "score": 3.175471,
+      "score": 3.103592,
       "views": 12,
       "downloads": 3,
       "wallpaperCount": 6,
@@ -305,7 +305,7 @@
     },
     {
       "tag": "背影",
-      "score": 2.586699,
+      "score": 2.528146,
       "views": 14,
       "downloads": 6,
       "wallpaperCount": 10,
@@ -338,9 +338,9 @@
     },
     {
       "tag": "可爱",
-      "score": 2.492069,
-      "views": 7,
-      "downloads": 4,
+      "score": 2.506877,
+      "views": 8,
+      "downloads": 5,
       "wallpaperCount": 11,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
       "series": [
@@ -349,6 +349,10 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/表情包/搞怪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_101225_976.webp",
+          "cdnTag": "v1.4.65"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_103039_540.webp",
           "cdnTag": "v1.4.65"
         },
         {
@@ -362,16 +366,12 @@
         {
           "thumbnail": "/thumbnail/avatar/人像/甜妹/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102718_679.webp",
           "cdnTag": "v1.4.65"
-        },
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102743_037.webp",
-          "cdnTag": "v1.4.65"
         }
       ]
     },
     {
       "tag": "长发",
-      "score": 2.154017,
+      "score": 2.105259,
       "views": 7,
       "downloads": 3,
       "wallpaperCount": 9,
@@ -404,7 +404,7 @@
     },
     {
       "tag": "女孩",
-      "score": 1.993048,
+      "score": 1.947934,
       "views": 3,
       "downloads": 1,
       "wallpaperCount": 9,
@@ -437,7 +437,7 @@
     },
     {
       "tag": "温馨",
-      "score": 1.984794,
+      "score": 1.939866,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 9,
@@ -469,8 +469,41 @@
       ]
     },
     {
+      "tag": "萌宠",
+      "score": 1.929552,
+      "views": 9,
+      "downloads": 4,
+      "wallpaperCount": 8,
+      "latestCreatedAt": "2026-10-11T03:12:56.455Z",
+      "series": [
+        "avatar"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/狗狗/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_101358_531.webp",
+          "cdnTag": "v1.4.65"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/0.webp",
+          "cdnTag": "v1.4.65"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_103039_540.webp",
+          "cdnTag": "v1.4.65"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102031_537.webp",
+          "cdnTag": "v1.4.65"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102025_372.webp",
+          "cdnTag": "v1.4.65"
+        }
+      ]
+    },
+    {
       "tag": "夏日",
-      "score": 1.953412,
+      "score": 1.909194,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 9,
@@ -503,7 +536,7 @@
     },
     {
       "tag": "甜美",
-      "score": 1.943309,
+      "score": 1.89932,
       "views": 2,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -535,41 +568,8 @@
       ]
     },
     {
-      "tag": "萌宠",
-      "score": 1.901373,
-      "views": 8,
-      "downloads": 3,
-      "wallpaperCount": 8,
-      "latestCreatedAt": "2026-10-11T03:12:56.455Z",
-      "series": [
-        "avatar"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/狗狗/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_101358_531.webp",
-          "cdnTag": "v1.4.65"
-        },
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/0.webp",
-          "cdnTag": "v1.4.65"
-        },
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102031_537.webp",
-          "cdnTag": "v1.4.65"
-        },
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102025_372.webp",
-          "cdnTag": "v1.4.65"
-        },
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102726_819.webp",
-          "cdnTag": "v1.4.65"
-        }
-      ]
-    },
-    {
       "tag": "少女",
-      "score": 1.829449,
+      "score": 1.788038,
       "views": 15,
       "downloads": 5,
       "wallpaperCount": 7,
@@ -602,9 +602,9 @@
     },
     {
       "tag": "猫咪",
-      "score": 1.588174,
-      "views": 5,
-      "downloads": 1,
+      "score": 1.623443,
+      "views": 6,
+      "downloads": 2,
       "wallpaperCount": 7,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
       "series": [
@@ -613,6 +613,10 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/0.webp",
+          "cdnTag": "v1.4.65"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_103039_540.webp",
           "cdnTag": "v1.4.65"
         },
         {
@@ -626,16 +630,12 @@
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102726_819.webp",
           "cdnTag": "v1.4.65"
-        },
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_102743_037.webp",
-          "cdnTag": "v1.4.65"
         }
       ]
     },
     {
       "tag": "萌娃",
-      "score": 1.347843,
+      "score": 1.317333,
       "views": 3,
       "downloads": 0,
       "wallpaperCount": 6,
@@ -668,7 +668,7 @@
     },
     {
       "tag": "搞怪",
-      "score": 1.231877,
+      "score": 1.203992,
       "views": 15,
       "downloads": 7,
       "wallpaperCount": 4,
@@ -697,7 +697,7 @@
     },
     {
       "tag": "插画",
-      "score": 1.012914,
+      "score": 0.989986,
       "views": 4,
       "downloads": 3,
       "wallpaperCount": 4,
@@ -726,7 +726,7 @@
     },
     {
       "tag": "秋日枫叶",
-      "score": 0.981029,
+      "score": 0.958822,
       "views": 3,
       "downloads": 0,
       "wallpaperCount": 2,
@@ -747,7 +747,7 @@
     },
     {
       "tag": "清新",
-      "score": 0.955281,
+      "score": 0.933657,
       "views": 4,
       "downloads": 3,
       "wallpaperCount": 4,
@@ -776,7 +776,7 @@
     },
     {
       "tag": "卡通",
-      "score": 0.929944,
+      "score": 0.908894,
       "views": 3,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -805,7 +805,7 @@
     },
     {
       "tag": "表情包",
-      "score": 0.918678,
+      "score": 0.897883,
       "views": 9,
       "downloads": 6,
       "wallpaperCount": 3,
@@ -830,7 +830,7 @@
     },
     {
       "tag": "海边",
-      "score": 0.908665,
+      "score": 0.888096,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 4,
@@ -859,7 +859,7 @@
     },
     {
       "tag": "夜晚",
-      "score": 0.901596,
+      "score": 0.881187,
       "views": 6,
       "downloads": 5,
       "wallpaperCount": 3,
@@ -884,7 +884,7 @@
     },
     {
       "tag": "玩偶",
-      "score": 0.898562,
+      "score": 0.878222,
       "views": 2,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -913,7 +913,7 @@
     },
     {
       "tag": "冬日",
-      "score": 0.898562,
+      "score": 0.878222,
       "views": 2,
       "downloads": 0,
       "wallpaperCount": 4,
@@ -942,7 +942,7 @@
     },
     {
       "tag": "小狗",
-      "score": 0.780837,
+      "score": 0.763162,
       "views": 5,
       "downloads": 2,
       "wallpaperCount": 3,
@@ -967,7 +967,7 @@
     },
     {
       "tag": "俏皮",
-      "score": 0.780837,
+      "score": 0.763162,
       "views": 8,
       "downloads": 1,
       "wallpaperCount": 3,
@@ -992,7 +992,7 @@
     },
     {
       "tag": "笑容",
-      "score": 0.766795,
+      "score": 0.749438,
       "views": 5,
       "downloads": 2,
       "wallpaperCount": 3,
@@ -1017,7 +1017,7 @@
     },
     {
       "tag": "优雅",
-      "score": 0.746331,
+      "score": 0.729437,
       "views": 4,
       "downloads": 1,
       "wallpaperCount": 3,
@@ -1042,7 +1042,7 @@
     },
     {
       "tag": "动漫",
-      "score": 0.739352,
+      "score": 0.722616,
       "views": 4,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1067,7 +1067,7 @@
     },
     {
       "tag": "帽子",
-      "score": 0.739352,
+      "score": 0.722616,
       "views": 4,
       "downloads": 0,
       "wallpaperCount": 3,
@@ -1092,7 +1092,7 @@
     },
     {
       "tag": "静谧",
-      "score": 0.70797,
+      "score": 0.691944,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 3,
@@ -1117,7 +1117,7 @@
     },
     {
       "tag": "创意",
-      "score": 0.699715,
+      "score": 0.683877,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 3,
@@ -1142,7 +1142,7 @@
     },
     {
       "tag": "黑色连帽衫",
-      "score": 0.611525,
+      "score": 0.597682,
       "views": 4,
       "downloads": 4,
       "wallpaperCount": 2,
@@ -1163,7 +1163,7 @@
     },
     {
       "tag": "日落",
-      "score": 0.578867,
+      "score": 0.565764,
       "views": 4,
       "downloads": 2,
       "wallpaperCount": 2,
