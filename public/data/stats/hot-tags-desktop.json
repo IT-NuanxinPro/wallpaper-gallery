@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T21:18:59.186Z",
+  "generatedAt": "2026-12-19T20:29:42.294Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-19T21:18:59.186Z",
+  "windowStart": "2026-09-20T20:29:42.294Z",
   "series": "desktop",
   "total": 1631,
   "tags": [
     {
       "tag": "插画",
-      "score": 136.117785,
-      "views": 1239,
-      "downloads": 376,
+      "score": 133.299404,
+      "views": 1249,
+      "downloads": 378,
       "wallpaperCount": 176,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -41,9 +41,9 @@
     },
     {
       "tag": "人像",
-      "score": 134.135309,
-      "views": 1123,
-      "downloads": 201,
+      "score": 131.31067,
+      "views": 1144,
+      "downloads": 203,
       "wallpaperCount": 165,
       "latestCreatedAt": "2026-12-11T06:49:15.924Z",
       "series": [
@@ -74,9 +74,9 @@
     },
     {
       "tag": "动漫",
-      "score": 94.832533,
-      "views": 908,
-      "downloads": 262,
+      "score": 92.971749,
+      "views": 914,
+      "downloads": 264,
       "wallpaperCount": 122,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -107,9 +107,9 @@
     },
     {
       "tag": "国风",
-      "score": 67.837472,
-      "views": 422,
-      "downloads": 115,
+      "score": 66.352571,
+      "views": 423,
+      "downloads": 116,
       "wallpaperCount": 83,
       "latestCreatedAt": "2026-12-11T06:16:14.961Z",
       "series": [
@@ -140,9 +140,9 @@
     },
     {
       "tag": "二次元",
-      "score": 61.763591,
-      "views": 618,
-      "downloads": 171,
+      "score": 60.523147,
+      "views": 621,
+      "downloads": 173,
       "wallpaperCount": 81,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -173,8 +173,8 @@
     },
     {
       "tag": "氛围感",
-      "score": 50.908047,
-      "views": 342,
+      "score": 49.854813,
+      "views": 346,
       "downloads": 54,
       "wallpaperCount": 65,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -187,12 +187,12 @@
           "cdnTag": "v1.5.54"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-08-13_37746.webp",
-          "cdnTag": "v1.5.44"
-        },
-        {
           "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_36060.webp",
           "cdnTag": "v1.5.54"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-08-13_37746.webp",
+          "cdnTag": "v1.5.44"
         },
         {
           "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-09-09_38076.webp",
@@ -206,9 +206,9 @@
     },
     {
       "tag": "风景",
-      "score": 49.55181,
-      "views": 578,
-      "downloads": 221,
+      "score": 48.676378,
+      "views": 586,
+      "downloads": 223,
       "wallpaperCount": 63,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -220,16 +220,16 @@
           "cdnTag": "v1.5.54"
         },
         {
-          "thumbnail": "/thumbnail/desktop/风景/自然/2025-07-28_38328.webp",
-          "cdnTag": "v1.5.53"
-        },
-        {
           "thumbnail": "/thumbnail/desktop/风景/建筑/2025-06-25_35000.webp",
           "cdnTag": "v1.5.54"
         },
         {
           "thumbnail": "/thumbnail/desktop/风景/建筑/2025-07-08_35303.webp",
           "cdnTag": "v1.5.54"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/自然/2025-07-28_38328.webp",
+          "cdnTag": "v1.5.53"
         },
         {
           "thumbnail": "/thumbnail/desktop/风景/自然/2025-07-17_35255.webp",
@@ -239,9 +239,9 @@
     },
     {
       "tag": "场景",
-      "score": 43.30686,
-      "views": 473,
-      "downloads": 145,
+      "score": 42.400855,
+      "views": 478,
+      "downloads": 146,
       "wallpaperCount": 55,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -272,8 +272,8 @@
     },
     {
       "tag": "氛围感人像",
-      "score": 38.943521,
-      "views": 233,
+      "score": 38.154309,
+      "views": 237,
       "downloads": 35,
       "wallpaperCount": 48,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -286,12 +286,12 @@
           "cdnTag": "v1.5.54"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-08-13_37746.webp",
-          "cdnTag": "v1.5.44"
-        },
-        {
           "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-06-24_36060.webp",
           "cdnTag": "v1.5.54"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-08-13_37746.webp",
+          "cdnTag": "v1.5.44"
         },
         {
           "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-08-15_37750.webp",
@@ -305,9 +305,9 @@
     },
     {
       "tag": "游戏",
-      "score": 30.485712,
-      "views": 158,
-      "downloads": 37,
+      "score": 29.960308,
+      "views": 162,
+      "downloads": 38,
       "wallpaperCount": 34,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -331,16 +331,16 @@
           "cdnTag": "v1.5.53"
         },
         {
-          "thumbnail": "/thumbnail/desktop/游戏/通用/2025-07-19_37178.webp",
-          "cdnTag": "v1.5.53"
+          "thumbnail": "/thumbnail/desktop/游戏/黑神话悟空/2025-06-27_36159.webp",
+          "cdnTag": "v1.5.54"
         }
       ]
     },
     {
       "tag": "国风插画",
-      "score": 28.527026,
-      "views": 231,
-      "downloads": 76,
+      "score": 27.909591,
+      "views": 232,
+      "downloads": 77,
       "wallpaperCount": 38,
       "latestCreatedAt": "2026-12-11T06:16:14.961Z",
       "series": [
@@ -371,7 +371,7 @@
     },
     {
       "tag": "国风人像",
-      "score": 24.473287,
+      "score": 23.933233,
       "views": 125,
       "downloads": 17,
       "wallpaperCount": 28,
@@ -404,7 +404,7 @@
     },
     {
       "tag": "清新",
-      "score": 22.334619,
+      "score": 21.84176,
       "views": 180,
       "downloads": 48,
       "wallpaperCount": 29,
@@ -437,8 +437,8 @@
     },
     {
       "tag": "自然",
-      "score": 19.957951,
-      "views": 278,
+      "score": 19.620006,
+      "views": 283,
       "downloads": 115,
       "wallpaperCount": 27,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -470,7 +470,7 @@
     },
     {
       "tag": "清新人像",
-      "score": 19.945996,
+      "score": 19.505847,
       "views": 134,
       "downloads": 31,
       "wallpaperCount": 24,
@@ -502,42 +502,9 @@
       ]
     },
     {
-      "tag": "蓝天白云",
-      "score": 15.439375,
-      "views": 158,
-      "downloads": 65,
-      "wallpaperCount": 19,
-      "latestCreatedAt": "2026-12-11T05:09:16.863Z",
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-08-20_37833.webp",
-          "cdnTag": "v1.5.44"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/场景/2025-07-23_38148.webp",
-          "cdnTag": "v1.5.53"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-11-11_39840.webp",
-          "cdnTag": "v1.5.39"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/插画/卡通/2025-09-26_38379.webp",
-          "cdnTag": "v1.5.41"
-        },
-        {
-          "thumbnail": "/thumbnail/desktop/游戏/通用/2025-10-10_38608.webp",
-          "cdnTag": "v1.5.40"
-        }
-      ]
-    },
-    {
       "tag": "风光摄影",
-      "score": 15.403127,
-      "views": 91,
+      "score": 15.107765,
+      "views": 94,
       "downloads": 28,
       "wallpaperCount": 17,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -568,9 +535,42 @@
       ]
     },
     {
+      "tag": "蓝天白云",
+      "score": 15.102163,
+      "views": 159,
+      "downloads": 65,
+      "wallpaperCount": 19,
+      "latestCreatedAt": "2026-12-11T05:09:16.863Z",
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-08-20_37833.webp",
+          "cdnTag": "v1.5.44"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/场景/2025-07-23_38148.webp",
+          "cdnTag": "v1.5.53"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/清新/2025-11-11_39840.webp",
+          "cdnTag": "v1.5.39"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/插画/卡通/2025-09-26_38379.webp",
+          "cdnTag": "v1.5.41"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/游戏/通用/2025-10-10_38608.webp",
+          "cdnTag": "v1.5.40"
+        }
+      ]
+    },
+    {
       "tag": "二次元插画",
-      "score": 14.187291,
-      "views": 94,
+      "score": 13.901616,
+      "views": 96,
       "downloads": 21,
       "wallpaperCount": 17,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -602,9 +602,9 @@
     },
     {
       "tag": "魅力",
-      "score": 13.485454,
-      "views": 317,
-      "downloads": 45,
+      "score": 13.238825,
+      "views": 333,
+      "downloads": 47,
       "wallpaperCount": 17,
       "latestCreatedAt": "2026-12-11T06:49:15.924Z",
       "series": [
@@ -635,8 +635,8 @@
     },
     {
       "tag": "银发少女",
-      "score": 12.90875,
-      "views": 207,
+      "score": 12.630778,
+      "views": 209,
       "downloads": 45,
       "wallpaperCount": 17,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -668,7 +668,7 @@
     },
     {
       "tag": "卡通",
-      "score": 12.138117,
+      "score": 11.870264,
       "views": 61,
       "downloads": 19,
       "wallpaperCount": 17,
@@ -701,9 +701,9 @@
     },
     {
       "tag": "场景插画",
-      "score": 12.019901,
-      "views": 122,
-      "downloads": 38,
+      "score": 11.773727,
+      "views": 124,
+      "downloads": 39,
       "wallpaperCount": 15,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -734,8 +734,8 @@
     },
     {
       "tag": "自然风光",
-      "score": 11.561472,
-      "views": 202,
+      "score": 11.366381,
+      "views": 204,
       "downloads": 94,
       "wallpaperCount": 17,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -767,7 +767,7 @@
     },
     {
       "tag": "古装女子",
-      "score": 11.505211,
+      "score": 11.251324,
       "views": 58,
       "downloads": 8,
       "wallpaperCount": 14,
@@ -800,7 +800,7 @@
     },
     {
       "tag": "星空",
-      "score": 10.625377,
+      "score": 10.390906,
       "views": 115,
       "downloads": 39,
       "wallpaperCount": 13,
@@ -833,7 +833,7 @@
     },
     {
       "tag": "长发",
-      "score": 10.615111,
+      "score": 10.380867,
       "views": 76,
       "downloads": 8,
       "wallpaperCount": 14,
@@ -866,8 +866,8 @@
     },
     {
       "tag": "长发女子",
-      "score": 10.514872,
-      "views": 55,
+      "score": 10.338771,
+      "views": 58,
       "downloads": 9,
       "wallpaperCount": 13,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -880,12 +880,12 @@
           "cdnTag": "v1.5.54"
         },
         {
-          "thumbnail": "/thumbnail/desktop/人像/清新/2025-10-12_38678.webp",
-          "cdnTag": "v1.5.40"
-        },
-        {
           "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-09-24_38333.webp",
           "cdnTag": "v1.5.41"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/人像/清新/2025-10-12_38678.webp",
+          "cdnTag": "v1.5.40"
         },
         {
           "thumbnail": "/thumbnail/desktop/人像/氛围感/2025-10-08_38571.webp",
@@ -899,9 +899,9 @@
     },
     {
       "tag": "卡通插画",
-      "score": 10.17532,
-      "views": 66,
-      "downloads": 14,
+      "score": 10.064855,
+      "views": 69,
+      "downloads": 15,
       "wallpaperCount": 13,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
@@ -932,8 +932,8 @@
     },
     {
       "tag": "冷色调",
-      "score": 9.729765,
-      "views": 78,
+      "score": 9.566187,
+      "views": 79,
       "downloads": 13,
       "wallpaperCount": 13,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -942,12 +942,12 @@
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/desktop/风景/天空/2025-09-22_38329.webp",
-          "cdnTag": "v1.5.41"
-        },
-        {
           "thumbnail": "/thumbnail/desktop/风景/自然/2025-07-03_35980.webp",
           "cdnTag": "v1.5.54"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/风景/天空/2025-09-22_38329.webp",
+          "cdnTag": "v1.5.41"
         },
         {
           "thumbnail": "/thumbnail/desktop/插画/国风/2025-08-30_37981.webp",
@@ -965,7 +965,7 @@
     },
     {
       "tag": "三维渲染",
-      "score": 9.238706,
+      "score": 9.034835,
       "views": 93,
       "downloads": 10,
       "wallpaperCount": 12,
@@ -998,7 +998,7 @@
     },
     {
       "tag": "白鹿",
-      "score": 9.234408,
+      "score": 9.030632,
       "views": 59,
       "downloads": 9,
       "wallpaperCount": 14,
@@ -1031,7 +1031,7 @@
     },
     {
       "tag": "柔光摄影",
-      "score": 9.011449,
+      "score": 8.812593,
       "views": 41,
       "downloads": 3,
       "wallpaperCount": 12,
@@ -1064,7 +1064,7 @@
     },
     {
       "tag": "原神",
-      "score": 8.96784,
+      "score": 8.769946,
       "views": 45,
       "downloads": 10,
       "wallpaperCount": 11,
@@ -1097,7 +1097,7 @@
     },
     {
       "tag": "影视",
-      "score": 8.662934,
+      "score": 8.471768,
       "views": 55,
       "downloads": 25,
       "wallpaperCount": 12,
@@ -1130,8 +1130,8 @@
     },
     {
       "tag": "雪山",
-      "score": 8.557102,
-      "views": 130,
+      "score": 8.386704,
+      "views": 131,
       "downloads": 49,
       "wallpaperCount": 13,
       "latestCreatedAt": "2026-11-30T08:35:02.432Z",
@@ -1163,8 +1163,8 @@
     },
     {
       "tag": "动漫插画",
-      "score": 8.458178,
-      "views": 68,
+      "score": 8.308863,
+      "views": 70,
       "downloads": 23,
       "wallpaperCount": 10,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -1181,12 +1181,12 @@
           "cdnTag": "v1.5.54"
         },
         {
-          "thumbnail": "/thumbnail/desktop/动漫/新世纪福音战士/2025-11-23_40285.webp",
-          "cdnTag": "v1.5.28"
-        },
-        {
           "thumbnail": "/thumbnail/desktop/动漫/插画/2025-09-13_38138.webp",
           "cdnTag": "v1.5.43"
+        },
+        {
+          "thumbnail": "/thumbnail/desktop/动漫/新世纪福音战士/2025-11-23_40285.webp",
+          "cdnTag": "v1.5.28"
         },
         {
           "thumbnail": "/thumbnail/desktop/动漫/新世纪福音战士/2025-09-29_38397.webp",
@@ -1196,7 +1196,7 @@
     },
     {
       "tag": "创意",
-      "score": 8.200328,
+      "score": 8.01937,
       "views": 199,
       "downloads": 63,
       "wallpaperCount": 15,
@@ -1229,7 +1229,7 @@
     },
     {
       "tag": "汽车",
-      "score": 8.175068,
+      "score": 7.994668,
       "views": 25,
       "downloads": 10,
       "wallpaperCount": 9,
@@ -1262,8 +1262,8 @@
     },
     {
       "tag": "治愈系",
-      "score": 8.021577,
-      "views": 101,
+      "score": 7.854173,
+      "views": 103,
       "downloads": 27,
       "wallpaperCount": 9,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
@@ -1295,9 +1295,9 @@
     },
     {
       "tag": "日系动漫",
-      "score": 7.901343,
+      "score": 7.757515,
       "views": 66,
-      "downloads": 20,
+      "downloads": 21,
       "wallpaperCount": 7,
       "latestCreatedAt": "2026-12-11T06:38:49.401Z",
       "series": [
