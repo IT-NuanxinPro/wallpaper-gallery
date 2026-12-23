@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-22T22:23:43.251Z",
+  "exportedAt": "2026-12-23T22:10:29.278Z",
   "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
   "weekStart": "2026-12-21",
   "monthStart": "2026-12-01",
-  "rowCount": 2766,
+  "rowCount": 2767,
   "items": [
     {
       "asset_key": "bing:2025-12-30.jpg",
@@ -35903,13 +35903,13 @@
       "asset_key": "bing:bing-2026-12-21.jpg",
       "image_id": "bing-2026-12-21.jpg",
       "legacy_ambiguous": false,
-      "views": 2,
+      "views": 3,
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
+      "week_views": 3,
       "week_downloads": 1,
-      "month_views": 2,
+      "month_views": 3,
       "month_downloads": 1
     },
     {
@@ -35924,6 +35924,19 @@
       "week_downloads": 1,
       "month_views": 1,
       "month_downloads": 1
+    },
+    {
+      "asset_key": "bing:bing-2026-12-23.jpg",
+      "image_id": "bing-2026-12-23.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:微信图片_20260120161635_519_4.jpg",
