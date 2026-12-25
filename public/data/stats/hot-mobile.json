@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-24T22:11:58.687Z",
+  "exportedAt": "2026-12-25T22:09:53.926Z",
   "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
   "weekStart": "2026-12-21",
   "monthStart": "2026-12-01",
-  "rowCount": 993,
+  "rowCount": 1006,
   "items": [
     {
       "asset_key": "mobile:0 (11).jpg",
@@ -436,6 +436,19 @@
       "month_downloads": 1
     },
     {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%8F%92%E7%94%BB/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._7.jpg",
+      "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%8F%92%E7%94%BB/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._7.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%8F%92%E7%94%BB/image_%E7%A5%9E%E5%9B%BE%E5%A3%81%E7%BA%B8_%E9%94%81%E5%B1%8F%E5%A3%81%E7%BA%B8_%E5%A3%81%E7%BA%B8_%E8%AF%A5%E6%8D%A2%E5%A3%81..._27.png",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%8F%92%E7%94%BB/image_%E7%A5%9E%E5%9B%BE%E5%A3%81%E7%BA%B8_%E9%94%81%E5%B1%8F%E5%A3%81%E7%BA%B8_%E5%A3%81%E7%BA%B8_%E8%AF%A5%E6%8D%A2%E5%A3%81..._27.png",
       "legacy_ambiguous": false,
@@ -634,13 +647,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%98%8E%E6%98%9F/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_194732_338.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%98%8E%E6%98%9F/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_194732_338.jpg",
       "legacy_ambiguous": false,
-      "views": 8,
+      "views": 10,
       "downloads": 2,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 2,
       "week_downloads": 0,
-      "month_views": 3,
+      "month_views": 5,
       "month_downloads": 1
     },
     {
@@ -726,6 +739,19 @@
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%98%8E%E6%98%9F/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260204205046_606_4.jpg",
       "legacy_ambiguous": false,
       "views": 2,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%98%8E%E6%98%9F/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._22.jpg",
+      "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%98%8E%E6%98%9F/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._22.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
@@ -1492,13 +1518,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B0%9B%E5%9B%B4%E6%84%9F/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193926_692.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B0%9B%E5%9B%B4%E6%84%9F/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193926_692.jpg",
       "legacy_ambiguous": false,
-      "views": 31,
+      "views": 32,
       "downloads": 2,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
+      "week_views": 3,
       "week_downloads": 0,
-      "month_views": 16,
+      "month_views": 17,
       "month_downloads": 2
     },
     {
@@ -2077,14 +2103,14 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E3%80%90%E6%81%8B%E9%A3%8E%E3%80%9120260819160529.jpeg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E3%80%90%E6%81%8B%E9%A3%8E%E3%80%9120260819160529.jpeg",
       "legacy_ambiguous": false,
-      "views": 40,
-      "downloads": 12,
+      "views": 41,
+      "downloads": 13,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
-      "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 0
+      "week_views": 1,
+      "week_downloads": 1,
+      "month_views": 2,
+      "month_downloads": 1
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E3%80%90%E6%81%8B%E9%A3%8E%E3%80%9120260819160941.jpeg",
@@ -2129,13 +2155,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E4%BA%BA%E5%83%8F-%E4%BE%A7%E8%84%B8-%E5%85%AC%E4%BA%A4%E8%BD%A6%E5%86%85.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E4%BA%BA%E5%83%8F-%E4%BE%A7%E8%84%B8-%E5%85%AC%E4%BA%A4%E8%BD%A6%E5%86%85.jpg",
       "legacy_ambiguous": false,
-      "views": 16,
+      "views": 17,
       "downloads": 6,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 2,
       "month_downloads": 1
     },
     {
@@ -2831,26 +2857,26 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092706_925.png",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092706_925.png",
       "legacy_ambiguous": false,
-      "views": 6,
+      "views": 7,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 3,
+      "month_views": 4,
       "month_downloads": 0
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092723_127.png",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092723_127.png",
       "legacy_ambiguous": false,
-      "views": 4,
+      "views": 5,
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 2,
+      "month_views": 3,
       "month_downloads": 1
     },
     {
@@ -3085,6 +3111,19 @@
       "week_views": 0,
       "week_downloads": 0,
       "month_views": 2,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/02-%E9%9B%AA%E6%99%AF%E5%86%B7%E8%93%9D.png",
+      "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E6%B8%85%E6%96%B0/02-%E9%9B%AA%E6%99%AF%E5%86%B7%E8%93%9D.png",
+      "legacy_ambiguous": false,
+      "views": 1,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 1,
+      "week_downloads": 0,
+      "month_views": 1,
       "month_downloads": 0
     },
     {
@@ -3728,14 +3767,14 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E4%B8%9D%E8%A2%9C-%E5%A5%B3%E6%80%A7%E4%BA%BA%E5%83%8F.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E4%B8%9D%E8%A2%9C-%E5%A5%B3%E6%80%A7%E4%BA%BA%E5%83%8F.jpg",
       "legacy_ambiguous": false,
-      "views": 41,
-      "downloads": 7,
+      "views": 42,
+      "downloads": 8,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
-      "week_downloads": 0,
-      "month_views": 11,
-      "month_downloads": 3
+      "week_views": 3,
+      "week_downloads": 1,
+      "month_views": 12,
+      "month_downloads": 4
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E4%B8%AD%E8%A2%96-%E4%BD%8E%E8%83%B8-%E5%8C%85%E8%87%80%E8%A3%99.jpg",
@@ -3754,13 +3793,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E4%BA%BA%E5%83%8F-%E5%86%B7%E8%89%B3-%E5%BE%A1%E5%A7%90.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E4%BA%BA%E5%83%8F-%E5%86%B7%E8%89%B3-%E5%BE%A1%E5%A7%90.jpg",
       "legacy_ambiguous": false,
-      "views": 45,
+      "views": 46,
       "downloads": 11,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
+      "week_views": 3,
       "week_downloads": 1,
-      "month_views": 9,
+      "month_views": 10,
       "month_downloads": 5
     },
     {
@@ -3975,26 +4014,26 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%A5%B3%E6%80%A7-%E5%BE%A1%E5%A7%90-%E6%80%A7%E6%84%9F.png",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%A5%B3%E6%80%A7-%E5%BE%A1%E5%A7%90-%E6%80%A7%E6%84%9F.png",
       "legacy_ambiguous": false,
-      "views": 66,
+      "views": 67,
       "downloads": 14,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 4,
+      "month_views": 5,
       "month_downloads": 0
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%A5%BD%E8%BA%AB%E6%9D%90-%E5%AE%A4%E5%86%85-%E6%80%A7%E6%84%9F.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%A5%BD%E8%BA%AB%E6%9D%90-%E5%AE%A4%E5%86%85-%E6%80%A7%E6%84%9F.jpg",
       "legacy_ambiguous": false,
-      "views": 23,
+      "views": 24,
       "downloads": 4,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 9,
+      "month_views": 10,
       "month_downloads": 3
     },
     {
@@ -4274,13 +4313,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092748_193.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_092748_193.jpg",
       "legacy_ambiguous": false,
-      "views": 4,
+      "views": 5,
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 2,
       "month_downloads": 0
     },
     {
@@ -4352,13 +4391,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193844_377.jpg",
       "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-16_193844_377.jpg",
       "legacy_ambiguous": false,
-      "views": 69,
+      "views": 70,
       "downloads": 6,
       "likes": 0,
       "collects": 0,
-      "week_views": 3,
+      "week_views": 4,
       "week_downloads": 0,
-      "month_views": 41,
+      "month_views": 42,
       "month_downloads": 4
     },
     {
@@ -4399,6 +4438,19 @@
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 1
+    },
+    {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261224104610_4843_71.png",
+      "image_id": "path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261224104610_4843_71.png",
+      "legacy_ambiguous": false,
+      "views": 2,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 2,
+      "week_downloads": 0,
+      "month_views": 2,
+      "month_downloads": 0
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E4%BA%BA%E5%83%8F/%E9%AD%85%E5%8A%9B/%E7%99%BD%E8%A3%99%E5%B0%91%E5%A5%B3_%E5%B1%85%E5%AE%B6%E9%9D%99%E5%9D%90.png",
@@ -5948,6 +6000,19 @@
       "month_downloads": 0
     },
     {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E4%BA%8C%E6%AC%A1%E5%85%83/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._10.jpg",
+      "image_id": "path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E4%BA%8C%E6%AC%A1%E5%85%83/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._10.jpg",
+      "legacy_ambiguous": false,
+      "views": 2,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 2,
+      "week_downloads": 0,
+      "month_views": 2,
+      "month_downloads": 0
+    },
+    {
       "asset_key": "mobile:path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E4%BA%8C%E6%AC%A1%E5%85%83/image_%E9%AB%98%E7%BA%A73D%E6%99%AF%E6%B7%B1%E5%85%A8%E5%B1%8F%E5%A3%81%E7%BA%B8%E5%BC%A0%E5%BC%A0%E8%B4%A8%E6%84%9F%E6%8B%89%E6%BB%A1..._21.png",
       "image_id": "path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E4%BA%8C%E6%AC%A1%E5%85%83/image_%E9%AB%98%E7%BA%A73D%E6%99%AF%E6%B7%B1%E5%85%A8%E5%B1%8F%E5%A3%81%E7%BA%B8%E5%BC%A0%E5%BC%A0%E8%B4%A8%E6%84%9F%E6%8B%89%E6%BB%A1..._21.png",
       "legacy_ambiguous": false,
@@ -6546,6 +6611,19 @@
       "month_downloads": 0
     },
     {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._6.jpg",
+      "image_id": "path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._6.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
       "asset_key": "mobile:path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E6%B5%B7%E8%B4%BC%E7%8E%8B/%E4%BB%B0%E6%9C%9B%E5%A4%A9%E7%A9%BA%E6%8B%BC%E5%9B%BE.jpg",
       "image_id": "path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/%E6%B5%B7%E8%B4%BC%E7%8E%8B/%E4%BB%B0%E6%9C%9B%E5%A4%A9%E7%A9%BA%E6%8B%BC%E5%9B%BE.jpg",
       "legacy_ambiguous": false,
@@ -7038,6 +7116,19 @@
       "week_downloads": 0,
       "month_views": 1,
       "month_downloads": 0
+    },
+    {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/IP%E5%BD%A2%E8%B1%A1/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._20.jpg",
+      "image_id": "path:/wallpaper/mobile/%E5%8A%A8%E6%BC%AB/IP%E5%BD%A2%E8%B1%A1/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._20.jpg",
+      "legacy_ambiguous": false,
+      "views": 1,
+      "downloads": 1,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 1,
+      "week_downloads": 1,
+      "month_views": 1,
+      "month_downloads": 1
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E5%BD%B1%E8%A7%86/%E6%9F%AF%E5%8D%97/%E6%80%AA%E7%9B%97%E5%9F%BA%E5%BE%B7.jpg",
@@ -7966,14 +8057,14 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E5%BD%B1%E8%A7%86/%E7%96%AF%E7%8B%82%E5%8A%A8%E7%89%A9%E5%9F%8E/image_iOS26%E8%8B%B9%E6%9E%9C%E7%B3%BB%E7%BB%9F%E7%A9%BA%E9%97%B4%E6%99%AF%E6%B7%B1%E5%A3%81%E7%BA%B8%E6%95%88..._6.png",
       "image_id": "path:/wallpaper/mobile/%E5%BD%B1%E8%A7%86/%E7%96%AF%E7%8B%82%E5%8A%A8%E7%89%A9%E5%9F%8E/image_iOS26%E8%8B%B9%E6%9E%9C%E7%B3%BB%E7%BB%9F%E7%A9%BA%E9%97%B4%E6%99%AF%E6%B7%B1%E5%A3%81%E7%BA%B8%E6%95%88..._6.png",
       "legacy_ambiguous": false,
-      "views": 13,
-      "downloads": 5,
+      "views": 14,
+      "downloads": 6,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
-      "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 0
+      "week_views": 1,
+      "week_downloads": 1,
+      "month_views": 2,
+      "month_downloads": 1
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E5%88%9B%E6%84%8F/%E4%BA%8C%E6%AC%A1%E5%85%83-%E5%8A%A8%E6%BC%AB%E5%A5%B3%E5%AD%A9.png",
@@ -9133,6 +9224,19 @@
       "month_downloads": 1
     },
     {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E6%B0%9B%E5%9B%B4%E6%84%9F/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._19.jpg",
+      "image_id": "path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E6%B0%9B%E5%9B%B4%E6%84%9F/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._19.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
       "asset_key": "mobile:path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E7%88%B1%E5%9B%BD%E4%B8%BB%E9%A2%98/20260424170135.png",
       "image_id": "path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E7%88%B1%E5%9B%BD%E4%B8%BB%E9%A2%98/20260424170135.png",
       "legacy_ambiguous": false,
@@ -9214,13 +9318,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E8%90%8C%E5%AE%A0/2.png",
       "image_id": "path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E8%90%8C%E5%AE%A0/2.png",
       "legacy_ambiguous": false,
-      "views": 19,
+      "views": 21,
       "downloads": 7,
       "likes": 0,
       "collects": 0,
-      "week_views": 3,
+      "week_views": 5,
       "week_downloads": 0,
-      "month_views": 15,
+      "month_views": 17,
       "month_downloads": 6
     },
     {
@@ -9471,6 +9575,19 @@
       "month_downloads": 2
     },
     {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E9%A3%8E%E6%99%AF/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._5.jpg",
+      "image_id": "path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E9%A3%8E%E6%99%AF/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._5.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
       "asset_key": "mobile:path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E9%A3%8E%E6%99%AF/image_%E7%A5%9E%E5%9B%BE%E5%A3%81%E7%BA%B8_%E9%94%81%E5%B1%8F%E5%A3%81%E7%BA%B8_%E5%A3%81%E7%BA%B8_%E8%AF%A5%E6%8D%A2%E5%A3%81..._9.png",
       "image_id": "path:/wallpaper/mobile/%E6%8F%92%E7%94%BB/%E9%A3%8E%E6%99%AF/image_%E7%A5%9E%E5%9B%BE%E5%A3%81%E7%BA%B8_%E9%94%81%E5%B1%8F%E5%A3%81%E7%BA%B8_%E5%A3%81%E7%BA%B8_%E8%AF%A5%E6%8D%A2%E5%A3%81..._9.png",
       "legacy_ambiguous": false,
@@ -9643,13 +9760,13 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E6%B8%B8%E6%88%8F/%E5%8E%9F%E7%A5%9E/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._0.jpg",
       "image_id": "path:/wallpaper/mobile/%E6%B8%B8%E6%88%8F/%E5%8E%9F%E7%A5%9E/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._0.jpg",
       "legacy_ambiguous": false,
-      "views": 6,
+      "views": 9,
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 6,
+      "week_views": 9,
       "week_downloads": 1,
-      "month_views": 6,
+      "month_views": 9,
       "month_downloads": 1
     },
     {
@@ -9682,26 +9799,26 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E6%B8%B8%E6%88%8F/%E5%8E%9F%E7%A5%9E/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._3.jpg",
       "image_id": "path:/wallpaper/mobile/%E6%B8%B8%E6%88%8F/%E5%8E%9F%E7%A5%9E/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._3.jpg",
       "legacy_ambiguous": false,
-      "views": 3,
+      "views": 4,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 3,
+      "week_views": 4,
       "week_downloads": 0,
-      "month_views": 3,
+      "month_views": 4,
       "month_downloads": 0
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E6%B8%B8%E6%88%8F/%E5%8E%9F%E7%A5%9E/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._4.jpg",
       "image_id": "path:/wallpaper/mobile/%E6%B8%B8%E6%88%8F/%E5%8E%9F%E7%A5%9E/image_%E5%8E%9F%E7%A5%9E%E4%B8%A8%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B%E3%80%82%E6%88%91%E5%8F%88%E5%9B%9E%E6%9D%A5%E5%95%A6%23%E5%8E%9F%E7%A5%9E..._4.jpg",
       "legacy_ambiguous": false,
-      "views": 3,
+      "views": 5,
       "downloads": 1,
       "likes": 0,
       "collects": 0,
-      "week_views": 3,
+      "week_views": 5,
       "week_downloads": 1,
-      "month_views": 3,
+      "month_views": 5,
       "month_downloads": 1
     },
     {
@@ -10345,14 +10462,14 @@
       "asset_key": "mobile:path:/wallpaper/mobile/%E8%90%8C%E5%AE%A0/%E7%8C%AB%E5%92%AA/image_iOS26%E8%8B%B9%E6%9E%9C%E7%B3%BB%E7%BB%9F%E7%A9%BA%E9%97%B4%E6%99%AF%E6%B7%B1%E5%A3%81%E7%BA%B8%E6%95%88..._26.png",
       "image_id": "path:/wallpaper/mobile/%E8%90%8C%E5%AE%A0/%E7%8C%AB%E5%92%AA/image_iOS26%E8%8B%B9%E6%9E%9C%E7%B3%BB%E7%BB%9F%E7%A9%BA%E9%97%B4%E6%99%AF%E6%B7%B1%E5%A3%81%E7%BA%B8%E6%95%88..._26.png",
       "legacy_ambiguous": false,
-      "views": 10,
-      "downloads": 10,
+      "views": 11,
+      "downloads": 11,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
-      "week_downloads": 0,
-      "month_views": 0,
-      "month_downloads": 0
+      "week_views": 1,
+      "week_downloads": 1,
+      "month_views": 1,
+      "month_downloads": 1
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E8%90%8C%E5%AE%A0/%E9%80%9A%E7%94%A8/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260204204951_550_4.jpg",
@@ -11447,6 +11564,19 @@
       "month_downloads": 0
     },
     {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%98%9F%E7%A9%BA/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._23.jpg",
+      "image_id": "path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%98%9F%E7%A9%BA/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._23.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
       "asset_key": "mobile:path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%98%9F%E7%A9%BA/image_%E7%A5%9E%E5%9B%BE%E5%A3%81%E7%BA%B8_%E9%94%81%E5%B1%8F%E5%A3%81%E7%BA%B8_%E6%89%8B%E6%9C%BA%E5%A3%81%E7%BA%B8_%E5%A3%81..._20.png",
       "image_id": "path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%98%9F%E7%A9%BA/image_%E7%A5%9E%E5%9B%BE%E5%A3%81%E7%BA%B8_%E9%94%81%E5%B1%8F%E5%A3%81%E7%BA%B8_%E6%89%8B%E6%9C%BA%E5%A3%81%E7%BA%B8_%E5%A3%81..._20.png",
       "legacy_ambiguous": false,
@@ -11561,6 +11691,19 @@
       "week_views": 0,
       "week_downloads": 0,
       "month_views": 1,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%A3%AE%E6%9E%97/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._8.jpg",
+      "image_id": "path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%A3%AE%E6%9E%97/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._8.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -11692,6 +11835,19 @@
       "week_downloads": 0,
       "month_views": 2,
       "month_downloads": 1
+    },
+    {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%B5%B7%E6%BB%A8/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._24.jpg",
+      "image_id": "path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%B5%B7%E6%BB%A8/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._24.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E6%B5%B7%E6%BB%A8/image_%E9%AB%98%E7%BA%A7%E5%85%A8%E9%9D%A2%E5%B1%8F4k%E8%B6%85%E6%B8%85%E6%89%8B%E6%9C%BA%E5%A3%81%E7%BA%B8_%E6%99%AF%E6%B7%B1..._10.png",
@@ -12004,6 +12160,19 @@
       "week_downloads": 0,
       "month_views": 4,
       "month_downloads": 1
+    },
+    {
+      "asset_key": "mobile:path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E8%8A%B1%E5%8D%89/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._15.jpg",
+      "image_id": "path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E8%8A%B1%E5%8D%89/image_%E4%B8%80%E7%9C%BC%E5%BF%83%E5%8A%A8%E7%9A%84%E5%A3%81%E7%BA%B8%23%E5%A3%81%E7%BA%B8%23%E6%89%8B%E6%9C%BA%E5%A2%99%E7%BA%B8%23..._15.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "mobile:path:/wallpaper/mobile/%E9%A3%8E%E6%99%AF/%E8%8A%B1%E5%8D%89/image_%E9%AB%98%E7%BA%A7%E5%85%A8%E9%9D%A2%E5%B1%8F4k%E8%B6%85%E6%B8%85%E6%89%8B%E6%9C%BA%E5%A3%81%E7%BA%B8_%E6%99%AF%E6%B7%B1..._22.png",
