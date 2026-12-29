@@ -30,15 +30,29 @@ function handleLegacyHashUrl() {
 // 在路由初始化前处理旧 hash URL
 handleLegacyHashUrl()
 
-// 预渲染页面已包含统计脚本，客户端接管时避免重复加载。
 const umamiScriptUrl = import.meta.env.VITE_UMAMI_SCRIPT_URL
 const umamiWebsiteId = import.meta.env.VITE_UMAMI_WEBSITE_ID
-if (umamiScriptUrl && umamiWebsiteId && !document.querySelector('script[data-website-id]')) {
-  const script = document.createElement('script')
-  script.async = true
-  script.src = umamiScriptUrl
-  script.dataset.websiteId = umamiWebsiteId
-  document.head.prepend(script)
+if (umamiScriptUrl && umamiWebsiteId) {
+  // 热门标签先写入筛选参数再精简地址，Umami 会连续上报两次相同的最终 URL。
+  let lastPageUrl
+  window.umamiBeforeSend = (type, payload) => {
+    if (type !== 'event' || payload.name)
+      return payload
+    if (payload.url === lastPageUrl)
+      return false
+    lastPageUrl = payload.url
+    return payload
+  }
+
+  // 预渲染页面已包含统计脚本，客户端接管时避免重复加载。
+  if (!document.querySelector('script[data-website-id]')) {
+    const script = document.createElement('script')
+    script.async = true
+    script.src = umamiScriptUrl
+    script.dataset.websiteId = umamiWebsiteId
+    script.dataset.beforeSend = 'umamiBeforeSend'
+    document.head.prepend(script)
+  }
 }
 
 const { initTheme } = useTheme()

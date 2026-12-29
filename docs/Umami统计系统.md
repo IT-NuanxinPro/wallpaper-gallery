@@ -22,6 +22,8 @@ VITE_UMAMI_WEBSITE_ID=你的站点ID
 
 `src/main.js` 在两项都有值时加载脚本。预渲染页面会复用已有脚本，无需再向 `index.html` 添加标签。开发和测试环境默认关闭统计。
 
+点击热门标签时，路由会先写入筛选参数，再移除默认值。通过 [Umami 的发送前回调](https://docs.umami.is/docs/tracker-configuration#data-before-send) 合并同一文档内连续上报的相同完整 URL。切换页面后再返回、刷新页面和自定义事件均正常计数。
+
 ---
 
 ## 已追踪的事件
