@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T01:16:29.507Z",
+  "generatedAt": "2026-12-29T22:51:46.838Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-30T01:16:29.507Z",
+  "windowStart": "2026-09-30T22:51:46.838Z",
   "series": "bing",
-  "total": 88,
+  "total": 89,
   "tags": [
     {
       "tag": "班夫的美景",
-      "score": 1.18027,
+      "score": 1.155994,
       "views": 3,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -22,7 +22,7 @@
     },
     {
       "tag": "最长之夜的金色光芒",
-      "score": 1.145914,
+      "score": 1.122345,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -36,7 +36,7 @@
     },
     {
       "tag": "温暖极夜",
-      "score": 1.094167,
+      "score": 1.071661,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -50,7 +50,7 @@
     },
     {
       "tag": "灵感闪耀的光芒",
-      "score": 1.075357,
+      "score": 1.053239,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -64,7 +64,7 @@
     },
     {
       "tag": "去户外透透气",
-      "score": 1.071849,
+      "score": 1.049803,
       "views": 1,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -78,7 +78,7 @@
     },
     {
       "tag": "黑白相映的冬天",
-      "score": 1.069176,
+      "score": 1.047185,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -92,7 +92,7 @@
     },
     {
       "tag": "沿途皆是风景",
-      "score": 1.050796,
+      "score": 1.029183,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -106,7 +106,7 @@
     },
     {
       "tag": "节日快乐！",
-      "score": 1.047368,
+      "score": 1.025825,
       "views": 1,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -119,8 +119,22 @@
       ]
     },
     {
+      "tag": "圣诞节前夜",
+      "score": 1.002396,
+      "views": 1,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-24T00:00:00Z",
+      "series": [
+        "bing"
+      ],
+      "topWallpapers": [
+        "bing-2026-12-24.jpg"
+      ]
+    },
+    {
       "tag": "北极光之舞",
-      "score": 1.007069,
+      "score": 0.986356,
       "views": 6,
       "downloads": 4,
       "wallpaperCount": 1,
@@ -133,8 +147,22 @@
       ]
     },
     {
+      "tag": "初尝巧克力山",
+      "score": 0.97823,
+      "views": 0,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-29T00:00:00Z",
+      "series": [
+        "bing"
+      ],
+      "topWallpapers": [
+        "bing-2026-12-29.jpg"
+      ]
+    },
+    {
       "tag": "砂岩上的雕刻",
-      "score": 0.975961,
+      "score": 0.955887,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -148,7 +176,7 @@
     },
     {
       "tag": "冰山诞生的地方",
-      "score": 0.95367,
+      "score": 0.934055,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -162,7 +190,7 @@
     },
     {
       "tag": "礼赞大自然的巨人",
-      "score": 0.936781,
+      "score": 0.917513,
       "views": 3,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -176,7 +204,7 @@
     },
     {
       "tag": "水岸边的生命",
-      "score": 0.910247,
+      "score": 0.891524,
       "views": 5,
       "downloads": 3,
       "wallpaperCount": 1,
@@ -190,7 +218,7 @@
     },
     {
       "tag": "黑森林中的璀璨灯火",
-      "score": 0.894794,
+      "score": 0.87639,
       "views": 2,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -204,7 +232,7 @@
     },
     {
       "tag": "童话般的全景",
-      "score": 0.89207,
+      "score": 0.873722,
       "views": 4,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -217,22 +245,8 @@
       ]
     },
     {
-      "tag": "圣诞节前夜",
-      "score": 0.889806,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-24T00:00:00Z",
-      "series": [
-        "bing"
-      ],
-      "topWallpapers": [
-        "bing-2026-12-24.jpg"
-      ]
-    },
-    {
       "tag": "冬日的静谧雪境",
-      "score": 0.886799,
+      "score": 0.868559,
       "views": 5,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -246,7 +260,7 @@
     },
     {
       "tag": "披上璀璨灯饰",
-      "score": 0.869483,
+      "score": 0.851599,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -260,7 +274,7 @@
     },
     {
       "tag": "身形虽小，强健坚韧",
-      "score": 0.854387,
+      "score": 0.836813,
       "views": 2,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -274,7 +288,7 @@
     },
     {
       "tag": "白雪与山辉",
-      "score": 0.850727,
+      "score": 0.833229,
       "views": 1,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -288,7 +302,7 @@
     },
     {
       "tag": "历史的金色光芒",
-      "score": 0.848605,
+      "score": 0.831151,
       "views": 1,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -302,7 +316,7 @@
     },
     {
       "tag": "观鸟爱好者，集合！",
-      "score": 0.81231,
+      "score": 0.795602,
       "views": 1,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -316,7 +330,7 @@
     },
     {
       "tag": "荒野的呼吸",
-      "score": 0.797171,
+      "score": 0.780774,
       "views": 2,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -330,7 +344,7 @@
     },
     {
       "tag": "瓦莱塔的黎明",
-      "score": 0.790048,
+      "score": 0.773798,
       "views": 2,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -344,7 +358,7 @@
     },
     {
       "tag": "帝企鹅的家园",
-      "score": 0.783943,
+      "score": 0.767819,
       "views": 6,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -358,7 +372,7 @@
     },
     {
       "tag": "掠过海面",
-      "score": 0.748542,
+      "score": 0.733145,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -372,7 +386,7 @@
     },
     {
       "tag": "彩虹落下的地方",
-      "score": 0.732384,
+      "score": 0.71732,
       "views": 4,
       "downloads": 3,
       "wallpaperCount": 1,
@@ -386,7 +400,7 @@
     },
     {
       "tag": "跨越时光的桥梁",
-      "score": 0.731445,
+      "score": 0.7164,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -400,7 +414,7 @@
     },
     {
       "tag": "滑移中的斯凯岛",
-      "score": 0.709471,
+      "score": 0.694879,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -414,7 +428,7 @@
     },
     {
       "tag": "灰金交织的峡谷",
-      "score": 0.703853,
+      "score": 0.689376,
       "views": 2,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -428,7 +442,7 @@
     },
     {
       "tag": "礼赞节日宠儿",
-      "score": 0.674347,
+      "score": 0.660477,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -442,7 +456,7 @@
     },
     {
       "tag": "美国西南部的一场雪",
-      "score": 0.632067,
+      "score": 0.619066,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -456,7 +470,7 @@
     },
     {
       "tag": "秋日的保护色",
-      "score": 0.617631,
+      "score": 0.604927,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -470,7 +484,7 @@
     },
     {
       "tag": "海浪间的庇护所",
-      "score": 0.603929,
+      "score": 0.591507,
       "views": 3,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -484,7 +498,7 @@
     },
     {
       "tag": "自然中的几何之美",
-      "score": 0.603524,
+      "score": 0.59111,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -498,7 +512,7 @@
     },
     {
       "tag": "陶瓦屋顶下的梦",
-      "score": 0.602146,
+      "score": 0.58976,
       "views": 4,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -512,7 +526,7 @@
     },
     {
       "tag": "走进广阔的大自然",
-      "score": 0.567289,
+      "score": 0.55562,
       "views": 3,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -526,7 +540,7 @@
     },
     {
       "tag": "在峡湾中大快朵颐",
-      "score": 0.563108,
+      "score": 0.551525,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 1,
@@ -540,7 +554,7 @@
     },
     {
       "tag": "历经岁月，屹立不倒",
-      "score": 0.561969,
+      "score": 0.55041,
       "views": 4,
       "downloads": 2,
       "wallpaperCount": 1,
@@ -550,20 +564,6 @@
       ],
       "topWallpapers": [
         "bing-2026-11-16.jpg"
-      ]
-    },
-    {
-      "tag": "让野外的斑点身影长存",
-      "score": 0.560543,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-04T00:00:00Z",
-      "series": [
-        "bing"
-      ],
-      "topWallpapers": [
-        "bing-2026-12-04.jpg"
       ]
     }
   ]
