@@ -30,27 +30,16 @@ function handleLegacyHashUrl() {
 // 在路由初始化前处理旧 hash URL
 handleLegacyHashUrl()
 
-// 动态加载 Umami Analytics
-function loadUmamiAnalytics() {
-  const websiteId = import.meta.env.VITE_UMAMI_WEBSITE_ID
-  if (websiteId) {
-    const script = document.createElement('script')
-    script.async = true
-    script.src = 'https://cloud.umami.is/script.js'
-    script.setAttribute('data-website-id', websiteId)
-    // 插入到 head 的第一个位置，确保尽早加载
-    const firstScript = document.head.getElementsByTagName('script')[0]
-    if (firstScript) {
-      document.head.insertBefore(script, firstScript)
-    }
-    else {
-      document.head.appendChild(script)
-    }
-  }
+// 预渲染页面已包含统计脚本，客户端接管时避免重复加载。
+const umamiScriptUrl = import.meta.env.VITE_UMAMI_SCRIPT_URL
+const umamiWebsiteId = import.meta.env.VITE_UMAMI_WEBSITE_ID
+if (umamiScriptUrl && umamiWebsiteId && !document.querySelector('script[data-website-id]')) {
+  const script = document.createElement('script')
+  script.async = true
+  script.src = umamiScriptUrl
+  script.dataset.websiteId = umamiWebsiteId
+  document.head.prepend(script)
 }
-
-// 加载 Umami Analytics（尽早加载）
-loadUmamiAnalytics()
 
 const { initTheme } = useTheme()
 initTheme()

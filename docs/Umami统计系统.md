@@ -2,42 +2,25 @@
 
 ## 概述
 
-本项目使用 [Umami](https://umami.is/) 作为网站流量统计工具，用于追踪整体访问趋势和用户行为。
+生产站使用[自建 Umami](https://umami.061129.xyz/) 统计访问趋势和用户行为。
 
-**Umami 优势：**
-
-- ✅ 开源免费
-- ✅ 注重隐私（不使用 Cookie，符合 GDPR）
-- ✅ 轻量级（脚本仅 2KB）
-- ✅ 国内访问友好
-- ✅ 支持自定义事件追踪
-
-**与 Supabase 的分工：**
-
-| 工具     | 用途                     | 数据粒度     |
-| -------- | ------------------------ | ------------ |
-| Umami    | 整体流量、趋势、用户行为 | 事件名称计数 |
-| Supabase | 具体壁纸的下载/预览统计  | 详细记录     |
+| 工具 | 用途 |
+| --- | --- |
+| Umami | 页面访问、来源、自定义事件和事件属性 |
+| Supabase | 站内展示的单张壁纸统计和热门排行 |
 
 ---
 
 ## 配置方法
 
-### 1. 注册 Umami Cloud
+在 `.env.production` 中配置自建实例的脚本地址和站点 ID。Fork 部署时请同时替换这两项，或留空停用统计。
 
-访问 [Umami Cloud](https://cloud.umami.is) 注册账号并创建网站。
-
-### 2. 集成脚本
-
-在 `index.html` 中添加：
-
-```html
-<script defer src="https://cloud.umami.is/script.js" data-website-id="你的Website ID"></script>
+```dotenv
+VITE_UMAMI_SCRIPT_URL=https://umami.example.com/script.js
+VITE_UMAMI_WEBSITE_ID=你的站点ID
 ```
 
-### 3. 获取 API Key（可选）
-
-如需通过 API 获取数据，在 Umami 后台生成 API Key。
+`src/main.js` 在两项都有值时加载脚本。预渲染页面会复用已有脚本，无需再向 `index.html` 添加标签。开发和测试环境默认关闭统计。
 
 ---
 
@@ -83,10 +66,9 @@
 
 ### 生产环境验证
 
-1. 部署后访问网站并操作
-2. 登录 Umami Cloud
-3. 选择对应网站
-4. 查看 Events 页面
+1. 打开壁纸站，检查页面中只有一个带 `data-website-id` 的脚本。
+2. 切换页面，确认请求发往自建实例的 `/api/send`。
+3. 打开一张壁纸，在自建后台的 Wallpaper Gallery 中查看实时访问和 `wallpaper_preview` 事件。
 
 ---
 
@@ -122,35 +104,6 @@ function handleAction() {
 
 ---
 
-## API 使用
-
-### 获取事件统计
-
-```bash
-curl -s "https://api.umami.is/v1/websites/{websiteId}/metrics?startAt={timestamp}&endAt={timestamp}&type=event" \
-  -H "x-umami-api-key: 你的API Key"
-```
-
-**返回示例：**
-
-```json
-[
-  { "x": "wallpaper_preview", "y": 1079 },
-  { "x": "wallpaper_download", "y": 284 },
-  { "x": "filter_apply", "y": 633 }
-]
-```
-
-### 注意事项
-
-⚠️ **Umami Cloud 免费版限制：**
-
-- 只返回事件名称的总次数
-- 无法获取事件携带的详细数据（如具体哪个壁纸被下载）
-- 这就是为什么我们额外使用 Supabase 来记录详细统计
-
----
-
 ## 最佳实践
 
 ### 事件命名
@@ -174,5 +127,4 @@ curl -s "https://api.umami.is/v1/websites/{websiteId}/metrics?startAt={timestamp
 ## 相关链接
 
 - [Umami 官方文档](https://umami.is/docs)
-- [Umami Cloud Dashboard](https://cloud.umami.is)
-- [Umami API 文档](https://umami.is/docs/api)
+- [Umami 跟踪脚本配置](https://docs.umami.is/docs/tracker-configuration)
