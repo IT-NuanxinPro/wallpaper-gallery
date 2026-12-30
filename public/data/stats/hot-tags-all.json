@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-29T22:51:46.838Z",
+  "generatedAt": "2026-12-30T22:57:25.948Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-30T22:51:46.838Z",
+  "windowStart": "2026-10-01T22:57:25.948Z",
   "series": "all",
-  "total": 2605,
+  "total": 2750,
   "tags": [
     {
       "tag": "人像",
-      "score": 213.859224,
-      "views": 2870,
-      "downloads": 529,
-      "wallpaperCount": 399,
+      "score": 251.431148,
+      "views": 2924,
+      "downloads": 540,
+      "wallpaperCount": 438,
       "series": [
         "desktop",
         "mobile",
@@ -20,36 +20,36 @@
       "topWallpapers": [
         "微信图片_20261224104610_4843_71.png",
         "微信图片_20261223171835_4800_71.png",
-        "微信图片_20261223171949_4813_71.png",
         "2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg",
-        "2025-05-04_37224.jpg"
+        "微信图片_20261223171949_4813_71.png",
+        "02-雪景冷蓝.png"
       ]
     },
     {
       "tag": "插画",
-      "score": 202.354067,
-      "views": 1710,
-      "downloads": 497,
-      "wallpaperCount": 273,
+      "score": 204.31497,
+      "views": 1736,
+      "downloads": 505,
+      "wallpaperCount": 278,
       "series": [
         "desktop",
         "mobile",
         "avatar"
       ],
       "topWallpapers": [
-        "2025-04-24_36353.jpg",
         "2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg",
         "2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.jpg",
+        "2025-04-24_36353.jpg",
         "2025-05-04_37224.jpg",
-        "2025-05-31_35893-8fc744f2-ba3-mxwz5u40comc6a9yimf.jpg"
+        "2025-05-09_36288.jpg"
       ]
     },
     {
       "tag": "动漫",
-      "score": 133.137572,
-      "views": 1652,
-      "downloads": 390,
-      "wallpaperCount": 198,
+      "score": 138.599996,
+      "views": 1676,
+      "downloads": 391,
+      "wallpaperCount": 205,
       "series": [
         "desktop",
         "mobile",
@@ -57,19 +57,39 @@
         "video"
       ],
       "topWallpapers": [
+        "2025-04-07_36787-a3ac6460-a11-my73bx8setvm3pnign.jpg",
         "2025-05-04_37171.jpg",
         "微信图片_20261223171824_4798_71.png",
         "image_一眼心动的壁纸#壁纸#手机墙纸#..._10.jpg",
-        "2025-05-08_36203.jpg",
-        "image_一眼心动的壁纸#壁纸#手机墙纸#..._6.jpg"
+        "微信图片_20261230153643_4925_71.jpg"
+      ]
+    },
+    {
+      "tag": "二次元",
+      "score": 91.592353,
+      "views": 1040,
+      "downloads": 247,
+      "wallpaperCount": 129,
+      "series": [
+        "desktop",
+        "mobile",
+        "avatar",
+        "video"
+      ],
+      "topWallpapers": [
+        "2025-04-07_36787-a3ac6460-a11-my73bx8setvm3pnign.jpg",
+        "2025-05-04_37171.jpg",
+        "微信图片_20261223171824_4798_71.png",
+        "image_一眼心动的壁纸#壁纸#手机墙纸#..._10.jpg",
+        "image_原神丨雷电将军。我又回来啦#原神..._0.jpg"
       ]
     },
     {
       "tag": "国风",
-      "score": 89.239711,
-      "views": 623,
-      "downloads": 168,
-      "wallpaperCount": 116,
+      "score": 89.730067,
+      "views": 634,
+      "downloads": 170,
+      "wallpaperCount": 118,
       "series": [
         "desktop",
         "video"
@@ -79,78 +99,58 @@
         "2025-05-03_36294.jpg",
         "2025-04-24_37022.jpg",
         "2025-04-25_36414.jpg",
-        "2025-06-07_35897.jpg"
-      ]
-    },
-    {
-      "tag": "二次元",
-      "score": 87.601493,
-      "views": 1023,
-      "downloads": 246,
-      "wallpaperCount": 124,
-      "series": [
-        "desktop",
-        "mobile",
-        "avatar",
-        "video"
-      ],
-      "topWallpapers": [
-        "2025-05-04_37171.jpg",
-        "微信图片_20261223171824_4798_71.png",
-        "image_一眼心动的壁纸#壁纸#手机墙纸#..._10.jpg",
-        "image_原神丨雷电将军。我又回来啦#原神..._0.jpg",
-        "2025-05-08_36203.jpg"
-      ]
-    },
-    {
-      "tag": "风景",
-      "score": 69.455753,
-      "views": 916,
-      "downloads": 307,
-      "wallpaperCount": 99,
-      "series": [
-        "desktop",
-        "mobile"
-      ],
-      "topWallpapers": [
-        "2025-04-19_36402-8e8cc60e-da3-my735nxaxxoadtxzji.jpg",
-        "2025-06-15_35859.jpg",
-        "微信图片_20261223171902_4804_71.png",
-        "2025-04-17_37003-8e8cc60e-da3-my735oaa6ujpi4449uy.jpg",
-        "2025-06-04_35302.jpg"
+        "2025-04-20_37551-8e8cc60e-da3-my735nokesb6we2ipre.jpg"
       ]
     },
     {
       "tag": "氛围感",
-      "score": 61.016315,
-      "views": 544,
-      "downloads": 93,
-      "wallpaperCount": 101,
+      "score": 78.948186,
+      "views": 558,
+      "downloads": 96,
+      "wallpaperCount": 119,
       "series": [
         "desktop",
         "mobile",
         "avatar"
       ],
       "topWallpapers": [
+        "微信图片_20261230164708_40546_1.png",
         "image_一眼心动的壁纸#壁纸#手机墙纸#..._19.jpg",
-        "微信图片_20261223171841_4801_71.png",
-        "2025-06-13_35022.jpg",
-        "2025-04-17_37069-8e8cc60e-da3-my735o7garozpwowrai.jpg",
-        "2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.jpg"
+        "微信图片_20261230164705_40545_1.jpg",
+        "微信图片_20261230153645_4926_71.png",
+        "微信图片_20261223171841_4801_71.png"
+      ]
+    },
+    {
+      "tag": "风景",
+      "score": 71.669535,
+      "views": 929,
+      "downloads": 310,
+      "wallpaperCount": 102,
+      "series": [
+        "desktop",
+        "mobile"
+      ],
+      "topWallpapers": [
+        "2025-04-19_36402-8e8cc60e-da3-my735nxaxxoadtxzji.jpg",
+        "image_一眼心动的壁纸#壁纸#手机墙纸#..._8.jpg",
+        "2025-06-15_35859.jpg",
+        "微信图片_20261223171902_4804_71.png",
+        "2025-04-17_37003-8e8cc60e-da3-my735oaa6ujpi4449uy.jpg"
       ]
     },
     {
       "tag": "场景",
-      "score": 58.221664,
-      "views": 582,
-      "downloads": 170,
-      "wallpaperCount": 75,
+      "score": 58.155721,
+      "views": 585,
+      "downloads": 171,
+      "wallpaperCount": 76,
       "series": [
         "desktop"
       ],
       "topWallpapers": [
-        "2025-04-24_36353.jpg",
         "2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.jpg",
+        "2025-04-24_36353.jpg",
         "微信图片_20261223171907_4805_71.png",
         "2025-05-22_34950-8fc744f2-ba3-mxwz5vjkkkjkxz58vh.jpg",
         "2025-04-21_37170-8e8cc60e-da3-my735nkkbqdejrcfexr.jpg"
@@ -158,10 +158,10 @@
     },
     {
       "tag": "国风插画",
-      "score": 47.03597,
-      "views": 320,
+      "score": 47.234335,
+      "views": 324,
       "downloads": 98,
-      "wallpaperCount": 59,
+      "wallpaperCount": 60,
       "series": [
         "desktop"
       ],
@@ -169,16 +169,16 @@
         "2025-05-31_35893-8fc744f2-ba3-mxwz5u40comc6a9yimf.jpg",
         "2025-05-03_36294.jpg",
         "2025-04-25_36414.jpg",
-        "2025-06-07_35897.jpg",
-        "2025-06-19_35113.jpg"
+        "2025-04-20_37551-8e8cc60e-da3-my735nokesb6we2ipre.jpg",
+        "2025-06-07_35897.jpg"
       ]
     },
     {
       "tag": "游戏",
-      "score": 43.75911,
-      "views": 243,
+      "score": 46.134329,
+      "views": 246,
       "downloads": 49,
-      "wallpaperCount": 51,
+      "wallpaperCount": 54,
       "series": [
         "desktop",
         "mobile"
@@ -193,10 +193,10 @@
     },
     {
       "tag": "清新",
-      "score": 40.170138,
-      "views": 759,
-      "downloads": 141,
-      "wallpaperCount": 90,
+      "score": 42.700385,
+      "views": 769,
+      "downloads": 145,
+      "wallpaperCount": 93,
       "series": [
         "desktop",
         "mobile",
@@ -206,33 +206,34 @@
         "02-雪景冷蓝.png",
         "微信图片_20261223171917_4808_71.png",
         "微信图片_20261223171937_4811_71.png",
-        "2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.jpg",
-        "2025-07-02_36030.jpg"
+        "微信图片_20261230164703_40544_1.png",
+        "2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.jpg"
       ]
     },
     {
       "tag": "氛围感人像",
-      "score": 38.831314,
-      "views": 293,
+      "score": 42.258466,
+      "views": 296,
       "downloads": 41,
-      "wallpaperCount": 55,
+      "wallpaperCount": 59,
       "series": [
-        "desktop"
+        "desktop",
+        "mobile"
       ],
       "topWallpapers": [
         "微信图片_20261223171841_4801_71.png",
         "2025-06-13_35022.jpg",
+        "2025-04-12_36702-a3ac6460-a11-my73bwcxkrlkd6n7bzm.jpg",
         "2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.jpg",
-        "微信图片_20261223171924_4809_71.png",
-        "微信图片_20261223171849_4802_71.png"
+        "微信图片_20261230153700_4930_71.png"
       ]
     },
     {
       "tag": "魅力",
-      "score": 32.598577,
-      "views": 1087,
+      "score": 39.320099,
+      "views": 1103,
       "downloads": 188,
-      "wallpaperCount": 59,
+      "wallpaperCount": 66,
       "series": [
         "desktop",
         "mobile"
@@ -241,16 +242,16 @@
         "微信图片_20261224104610_4843_71.png",
         "微信图片_20261223171835_4800_71.png",
         "微信图片_20261223171949_4813_71.png",
-        "2025-04-30_36916.jpg",
-        "微信图片_20261223171911_4806_71.png"
+        "微信图片_20261223171954_4814_71.png",
+        "2025-04-30_36916.jpg"
       ]
     },
     {
       "tag": "治愈系",
-      "score": 30.298187,
-      "views": 298,
-      "downloads": 71,
-      "wallpaperCount": 33,
+      "score": 32.382,
+      "views": 309,
+      "downloads": 73,
+      "wallpaperCount": 35,
       "series": [
         "desktop",
         "mobile",
@@ -258,18 +259,18 @@
       ],
       "topWallpapers": [
         "image_一眼心动的壁纸#壁纸#手机墙纸#..._10.jpg",
+        "微信图片_20261230151953_40359_1.png",
         "2025-05-08_36203.jpg",
         "2025-05-20_35783-b8b97739-2c0-mxwzimo9cl0qt11elu.jpg",
-        "2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.jpg",
-        "2025-06-12_35784.jpg"
+        "2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.jpg"
       ]
     },
     {
       "tag": "银发少女",
-      "score": 26.062422,
-      "views": 279,
+      "score": 27.889347,
+      "views": 284,
       "downloads": 52,
-      "wallpaperCount": 32,
+      "wallpaperCount": 34,
       "series": [
         "desktop",
         "mobile",
@@ -278,33 +279,33 @@
       "topWallpapers": [
         "image_一眼心动的壁纸#壁纸#手机墙纸#..._10.jpg",
         "微信图片_20261223172000_4815_71.png",
+        "微信图片_20261230153645_4926_71.png",
         "微信图片_20261216164305_4567_71.png",
-        "2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg",
-        "2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.jpg"
+        "2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg"
       ]
     },
     {
       "tag": "国风人像",
-      "score": 24.025957,
-      "views": 146,
+      "score": 24.60126,
+      "views": 147,
       "downloads": 23,
-      "wallpaperCount": 32,
+      "wallpaperCount": 33,
       "series": [
         "desktop"
       ],
       "topWallpapers": [
         "微信图片_20261223171932_4810_71.png",
         "微信图片_20261223171943_4812_71.png",
+        "2025-04-14_36246-a3ac6460-a11-my73bw33seio4885ah.jpg",
         "2025-04-19_37548-8e8cc60e-da3-my735nufx5nzb2v1xif.jpg",
-        "2025-04-24_36396-8e8cc60e-da3-my735n2iyugy2zihcbj.jpg",
-        "2025-08-28_37946.jpg"
+        "2025-04-24_36396-8e8cc60e-da3-my735n2iyugy2zihcbj.jpg"
       ]
     },
     {
       "tag": "清新人像",
-      "score": 23.178398,
-      "views": 267,
-      "downloads": 52,
+      "score": 22.72073,
+      "views": 269,
+      "downloads": 53,
       "wallpaperCount": 33,
       "series": [
         "desktop",
@@ -319,9 +320,45 @@
       ]
     },
     {
+      "tag": "二次元插画",
+      "score": 20.684559,
+      "views": 121,
+      "downloads": 25,
+      "wallpaperCount": 26,
+      "series": [
+        "desktop",
+        "mobile"
+      ],
+      "topWallpapers": [
+        "2025-04-18_37240-8e8cc60e-da3-my735nzu4ls7qz4dpmi.jpg",
+        "2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.jpg",
+        "2025-05-23_36021-8fc744f2-ba3-mxwz5vdqv0zk2r3pe9h.jpg",
+        "2025-04-10_36852-a3ac6460-a11-my73bwrh3uzxxfh1k0d.jpg",
+        "2025-04-15_36802-a3ac6460-a11-my73bvyzye6ty0n9w2s.jpg"
+      ]
+    },
+    {
+      "tag": "自然",
+      "score": 19.107331,
+      "views": 337,
+      "downloads": 135,
+      "wallpaperCount": 31,
+      "series": [
+        "desktop",
+        "mobile"
+      ],
+      "topWallpapers": [
+        "2025-04-08_37066-a3ac6460-a11-my73bx636o4p7skshmo.jpg",
+        "2025-04-28_36249.jpg",
+        "2025-06-30_35880.jpg",
+        "2025-07-17_35255.jpg",
+        "2025-06-22_35879.jpg"
+      ]
+    },
+    {
       "tag": "长发",
-      "score": 19.536421,
-      "views": 417,
+      "score": 19.096466,
+      "views": 419,
       "downloads": 71,
       "wallpaperCount": 50,
       "series": [
@@ -338,46 +375,48 @@
       ]
     },
     {
-      "tag": "二次元插画",
-      "score": 18.86473,
-      "views": 119,
-      "downloads": 25,
-      "wallpaperCount": 24,
+      "tag": "原神",
+      "score": 18.888412,
+      "views": 91,
+      "downloads": 14,
+      "wallpaperCount": 22,
       "series": [
         "desktop",
         "mobile"
       ],
       "topWallpapers": [
-        "2025-04-18_37240-8e8cc60e-da3-my735nzu4ls7qz4dpmi.jpg",
+        "image_原神丨雷电将军。我又回来啦#原神..._0.jpg",
         "2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.jpg",
+        "image_原神丨雷电将军。我又回来啦#原神..._4.jpg",
         "2025-05-23_36021-8fc744f2-ba3-mxwz5vdqv0zk2r3pe9h.jpg",
-        "image_原神丨雷电将军。我又回来啦#原神..._3.jpg",
-        "2025-06-23_36018.jpg"
+        "2025-04-12_37367-a3ac6460-a11-my73bwff0gmg64tgkgla.jpg"
       ]
     },
     {
-      "tag": "自然",
-      "score": 18.384725,
-      "views": 335,
-      "downloads": 134,
-      "wallpaperCount": 30,
+      "tag": "IP形象",
+      "score": 17.611162,
+      "views": 218,
+      "downloads": 50,
+      "wallpaperCount": 31,
       "series": [
         "desktop",
-        "mobile"
+        "mobile",
+        "avatar",
+        "video"
       ],
       "topWallpapers": [
-        "2025-04-28_36249.jpg",
-        "2025-06-30_35880.jpg",
-        "2025-07-17_35255.jpg",
-        "2025-06-22_35879.jpg",
-        "2025-07-28_38328.jpg"
+        "2025-06-22_35817.jpg",
+        "image_一眼心动的壁纸#壁纸#手机墙纸#..._20.jpg",
+        "2025-06-23_35818.jpg",
+        "2025-04-21_36904-8e8cc60e-da3-my735nml08ww4ib1i19x.jpg",
+        "微信图片_20261230152005_40366_1.png"
       ]
     },
     {
       "tag": "蓝天白云",
-      "score": 17.781114,
-      "views": 236,
-      "downloads": 94,
+      "score": 17.437537,
+      "views": 237,
+      "downloads": 95,
       "wallpaperCount": 26,
       "series": [
         "desktop",
@@ -394,27 +433,26 @@
       ]
     },
     {
-      "tag": "原神",
-      "score": 17.026434,
-      "views": 89,
-      "downloads": 14,
-      "wallpaperCount": 20,
+      "tag": "风光摄影",
+      "score": 16.732275,
+      "views": 126,
+      "downloads": 39,
+      "wallpaperCount": 21,
       "series": [
-        "desktop",
-        "mobile"
+        "desktop"
       ],
       "topWallpapers": [
-        "image_原神丨雷电将军。我又回来啦#原神..._0.jpg",
-        "2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.jpg",
-        "image_原神丨雷电将军。我又回来啦#原神..._4.jpg",
-        "2025-05-23_36021-8fc744f2-ba3-mxwz5vdqv0zk2r3pe9h.jpg",
-        "image_原神丨雷电将军。我又回来啦#原神..._3.jpg"
+        "2025-06-15_35859.jpg",
+        "2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.jpg",
+        "2025-04-08_37066-a3ac6460-a11-my73bx636o4p7skshmo.jpg",
+        "2025-04-29_37023.jpg",
+        "2025-07-02_36148.jpg"
       ]
     },
     {
       "tag": "卡通",
-      "score": 16.096014,
-      "views": 96,
+      "score": 15.75867,
+      "views": 98,
       "downloads": 21,
       "wallpaperCount": 27,
       "series": [
@@ -431,46 +469,27 @@
       ]
     },
     {
-      "tag": "IP形象",
-      "score": 15.9991,
-      "views": 217,
-      "downloads": 49,
-      "wallpaperCount": 29,
+      "tag": "梦幻光影",
+      "score": 14.627957,
+      "views": 65,
+      "downloads": 12,
+      "wallpaperCount": 16,
       "series": [
         "desktop",
-        "mobile",
-        "avatar",
-        "video"
+        "mobile"
       ],
       "topWallpapers": [
-        "2025-06-22_35817.jpg",
-        "image_一眼心动的壁纸#壁纸#手机墙纸#..._20.jpg",
-        "2025-06-23_35818.jpg",
-        "2025-04-21_36904-8e8cc60e-da3-my735nml08ww4ib1i19x.jpg",
-        "2025-06-15_35821.jpg"
-      ]
-    },
-    {
-      "tag": "风光摄影",
-      "score": 15.949555,
-      "views": 124,
-      "downloads": 38,
-      "wallpaperCount": 20,
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        "2025-06-15_35859.jpg",
-        "2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.jpg",
-        "2025-04-29_37023.jpg",
-        "2025-07-02_36148.jpg",
-        "2025-07-17_35255.jpg"
+        "2025-05-30_36908-8fc744f2-ba3-mxwz5ucaifqyrppvu4.jpg",
+        "2025-05-02_37117.jpg",
+        "2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg",
+        "2025-04-14_36241-a3ac6460-a11-my73bw5sw4z2utg5oep.jpg",
+        "2025-05-05_37006.jpg"
       ]
     },
     {
       "tag": "desktop",
-      "score": 14.358228,
-      "views": 616,
+      "score": 14.04723,
+      "views": 623,
       "downloads": 120,
       "wallpaperCount": 24,
       "series": [
@@ -485,8 +504,25 @@
       ]
     },
     {
+      "tag": "奇幻插画",
+      "score": 13.682106,
+      "views": 59,
+      "downloads": 14,
+      "wallpaperCount": 14,
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        "2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.jpg",
+        "2025-05-22_34950-8fc744f2-ba3-mxwz5vjkkkjkxz58vh.jpg",
+        "微信图片_20261223171855_4803_71.png",
+        "微信图片_20261216164309_4568_71.png",
+        "2025-04-09_37123-a3ac6460-a11-my73bwzw68575gcysjm.jpg"
+      ]
+    },
+    {
       "tag": "冷色调",
-      "score": 13.971513,
+      "score": 13.651166,
       "views": 112,
       "downloads": 18,
       "wallpaperCount": 19,
@@ -504,8 +540,46 @@
       ]
     },
     {
+      "tag": "三维渲染",
+      "score": 13.615771,
+      "views": 126,
+      "downloads": 17,
+      "wallpaperCount": 19,
+      "series": [
+        "desktop",
+        "mobile"
+      ],
+      "topWallpapers": [
+        "2025-04-10_36737-a3ac6460-a11-my73bwuekf5gf11zshs.jpg",
+        "2025-05-25_34940-8fc744f2-ba3-mxwz5v7ans0m88sk9vn.jpg",
+        "2025-04-14_36241-a3ac6460-a11-my73bw5sw4z2utg5oep.jpg",
+        "微信图片_20261216164356_4583_71.png",
+        "2025-07-12_37169.jpg"
+      ]
+    },
+    {
+      "tag": "萌宠",
+      "score": 12.97774,
+      "views": 128,
+      "downloads": 49,
+      "wallpaperCount": 27,
+      "series": [
+        "desktop",
+        "mobile",
+        "avatar",
+        "video"
+      ],
+      "topWallpapers": [
+        "微信图片_2026-11-17_162159_828.jpg",
+        "微信图片_2026-11-17_162204_901.jpg",
+        "微信图片_20261230164735_40549_1.png",
+        "微信图片_2026-11-17_162140_092.jpg",
+        "微信图片_2026-11-17_162209_026.jpg"
+      ]
+    },
+    {
       "tag": "唯美插画",
-      "score": 12.929893,
+      "score": 12.633428,
       "views": 61,
       "downloads": 12,
       "wallpaperCount": 13,
@@ -522,29 +596,46 @@
       ]
     },
     {
-      "tag": "萌宠",
-      "score": 11.975912,
-      "views": 126,
-      "downloads": 49,
-      "wallpaperCount": 26,
+      "tag": "长发少女",
+      "score": 12.372482,
+      "views": 94,
+      "downloads": 19,
+      "wallpaperCount": 14,
+      "series": [
+        "desktop",
+        "mobile"
+      ],
+      "topWallpapers": [
+        "2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg",
+        "微信图片_20261223171824_4798_71.png",
+        "2025-05-09_36288.jpg",
+        "微信图片_20261223171841_4801_71.png",
+        "2025-04-12_36702-a3ac6460-a11-my73bwcxkrlkd6n7bzm.jpg"
+      ]
+    },
+    {
+      "tag": "自然风光",
+      "score": 12.322304,
+      "views": 251,
+      "downloads": 114,
+      "wallpaperCount": 22,
       "series": [
         "desktop",
         "mobile",
-        "avatar",
-        "video"
+        "avatar"
       ],
       "topWallpapers": [
-        "微信图片_2026-11-17_162140_092.jpg",
-        "微信图片_2026-11-17_162159_828.jpg",
-        "微信图片_2026-11-17_162204_901.jpg",
-        "微信图片_2026-11-17_162209_026.jpg",
-        "微信图片_2026-11-17_162221_176.jpg"
+        "2025-04-08_37066-a3ac6460-a11-my73bx636o4p7skshmo.jpg",
+        "2025-04-28_36249.jpg",
+        "2025-07-13_36054.jpg",
+        "2025-07-03_35980.jpg",
+        "2025-11-09_37969.jpg"
       ]
     },
     {
       "tag": "创意",
-      "score": 11.852251,
-      "views": 240,
+      "score": 11.584523,
+      "views": 241,
       "downloads": 71,
       "wallpaperCount": 29,
       "series": [
@@ -561,45 +652,47 @@
       ]
     },
     {
-      "tag": "梦幻光影",
-      "score": 11.714148,
-      "views": 63,
-      "downloads": 12,
-      "wallpaperCount": 13,
+      "tag": "半写实插画",
+      "score": 11.550941,
+      "views": 50,
+      "downloads": 6,
+      "wallpaperCount": 11,
       "series": [
         "desktop",
         "mobile"
       ],
       "topWallpapers": [
-        "2025-05-30_36908-8fc744f2-ba3-mxwz5ucaifqyrppvu4.jpg",
-        "2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg",
-        "2025-05-05_37006.jpg",
-        "2025-05-06_36416.jpg",
-        "2025-05-02_37117.jpg"
+        "2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg",
+        "2025-05-04_37224.jpg",
+        "2025-04-26_37116.jpg",
+        "image_一眼心动的壁纸#壁纸#手机墙纸#..._7.jpg",
+        "2025-04-11_37556-a3ac6460-a11-my73bwm8vgtrmfh5v3k.jpg"
       ]
     },
     {
-      "tag": "奇幻插画",
-      "score": 11.611923,
-      "views": 56,
-      "downloads": 13,
-      "wallpaperCount": 12,
+      "tag": "黑色长发",
+      "score": 11.470252,
+      "views": 87,
+      "downloads": 17,
+      "wallpaperCount": 14,
       "series": [
-        "desktop"
+        "desktop",
+        "mobile",
+        "video"
       ],
       "topWallpapers": [
-        "2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.jpg",
-        "2025-05-22_34950-8fc744f2-ba3-mxwz5vjkkkjkxz58vh.jpg",
-        "微信图片_20261223171855_4803_71.png",
-        "微信图片_20261216164309_4568_71.png",
-        "微信图片_20261216164342_4579_71.png"
+        "微信图片_20261223171917_4808_71.png",
+        "微信图片_20261230151946_40355_1.png",
+        "微信图片_20261230151957_40361_1.png",
+        "2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.jpg",
+        "2025-06-01_35284.jpg"
       ]
     },
     {
       "tag": "阳光",
-      "score": 11.507586,
-      "views": 282,
-      "downloads": 62,
+      "score": 11.345786,
+      "views": 286,
+      "downloads": 64,
       "wallpaperCount": 47,
       "series": [
         "desktop",
@@ -611,49 +704,12 @@
         "2026-07-10_43349.jpg",
         "侧颜-列车车窗-卷发.jpg",
         "人像-侧脸-公交车内.jpg",
-        "冬季穿搭-冬日少女.jpg"
-      ]
-    },
-    {
-      "tag": "自然风光",
-      "score": 11.458854,
-      "views": 250,
-      "downloads": 114,
-      "wallpaperCount": 21,
-      "series": [
-        "desktop",
-        "mobile",
-        "avatar"
-      ],
-      "topWallpapers": [
-        "2025-04-28_36249.jpg",
-        "2025-07-13_36054.jpg",
-        "2025-07-03_35980.jpg",
-        "2025-11-09_37969.jpg",
-        "微信图片_2026-11-16_193935_867.jpg"
-      ]
-    },
-    {
-      "tag": "三维渲染",
-      "score": 11.437246,
-      "views": 121,
-      "downloads": 16,
-      "wallpaperCount": 17,
-      "series": [
-        "desktop",
-        "mobile"
-      ],
-      "topWallpapers": [
-        "2025-05-25_34940-8fc744f2-ba3-mxwz5v7ans0m88sk9vn.jpg",
-        "微信图片_20261216164356_4583_71.png",
-        "2025-06-04_34951.jpg",
-        "2025-07-12_37169.jpg",
-        "2025-10-12_38634.jpg"
+        "人像-夏日-大海.jpg"
       ]
     },
     {
       "tag": "治愈系插画",
-      "score": 11.287067,
+      "score": 11.02827,
       "views": 60,
       "downloads": 24,
       "wallpaperCount": 13,
@@ -669,26 +725,8 @@
       ]
     },
     {
-      "tag": "长发少女",
-      "score": 11.261283,
-      "views": 89,
-      "downloads": 17,
-      "wallpaperCount": 13,
-      "series": [
-        "desktop",
-        "mobile"
-      ],
-      "topWallpapers": [
-        "微信图片_20261223171824_4798_71.png",
-        "2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg",
-        "2025-05-09_36288.jpg",
-        "微信图片_20261223171841_4801_71.png",
-        "2025-06-13_34953.jpg"
-      ]
-    },
-    {
       "tag": "星空",
-      "score": 11.183638,
+      "score": 10.927212,
       "views": 150,
       "downloads": 42,
       "wallpaperCount": 16,
@@ -706,9 +744,9 @@
     },
     {
       "tag": "卡通插画",
-      "score": 11.100057,
-      "views": 99,
-      "downloads": 23,
+      "score": 10.854045,
+      "views": 100,
+      "downloads": 24,
       "wallpaperCount": 16,
       "series": [
         "desktop",
@@ -724,7 +762,7 @@
     },
     {
       "tag": "长发女子",
-      "score": 11.030992,
+      "score": 10.778066,
       "views": 81,
       "downloads": 16,
       "wallpaperCount": 15,
@@ -740,28 +778,97 @@
       ]
     },
     {
-      "tag": "半写实插画",
-      "score": 10.465298,
-      "views": 46,
-      "downloads": 5,
-      "wallpaperCount": 10,
+      "tag": "水面倒影",
+      "score": 10.490261,
+      "views": 57,
+      "downloads": 17,
+      "wallpaperCount": 11,
       "series": [
-        "desktop",
-        "mobile"
+        "desktop"
       ],
       "topWallpapers": [
-        "2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg",
-        "2025-05-04_37224.jpg",
-        "2025-04-26_37116.jpg",
-        "image_一眼心动的壁纸#壁纸#手机墙纸#..._7.jpg",
-        "2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg"
+        "2025-06-04_35302.jpg",
+        "2025-04-26_37005.jpg",
+        "2025-06-01_37238-8fc744f2-ba3-mxwz5u07qdlbrqbj3pe.jpg",
+        "2025-05-26_35779-8fc744f2-ba3-mxwz5uu2pzy4on04i28.jpg",
+        "2025-04-07_37305-a3ac6460-a11-my73bxbmocg4psd03fa.jpg"
+      ]
+    },
+    {
+      "tag": "雪山",
+      "score": 10.253319,
+      "views": 146,
+      "downloads": 53,
+      "wallpaperCount": 17,
+      "series": [
+        "desktop",
+        "avatar"
+      ],
+      "topWallpapers": [
+        "2025-04-27_36786.jpg",
+        "2025-04-09_36801-a3ac6460-a11-my73bwx0kw7ob64b8bo.jpg",
+        "2025-04-29_37023.jpg",
+        "2025-11-08_40125.jpg",
+        "2026-02-27_41807.jpg"
+      ]
+    },
+    {
+      "tag": "建筑",
+      "score": 10.096977,
+      "views": 53,
+      "downloads": 7,
+      "wallpaperCount": 10,
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        "微信图片_20261223171902_4804_71.png",
+        "2025-06-04_35302.jpg",
+        "2025-05-26_34993-8fc744f2-ba3-mxwz5v0fipnehiyq4dh.jpg",
+        "2025-04-08_37357-a3ac6460-a11-my73bx3bapz5927q0p.jpg",
+        "2025-06-25_35000.jpg"
+      ]
+    },
+    {
+      "tag": "古装女子",
+      "score": 10.090516,
+      "views": 65,
+      "downloads": 12,
+      "wallpaperCount": 15,
+      "series": [
+        "desktop"
+      ],
+      "topWallpapers": [
+        "2025-04-14_36246-a3ac6460-a11-my73bw33seio4885ah.jpg",
+        "2025-08-14_37749.jpg",
+        "2025-10-23_39295.jpg",
+        "2025-07-06_36155.jpg",
+        "2025-10-23_39294.jpg"
+      ]
+    },
+    {
+      "tag": "黑发少女",
+      "score": 10.049383,
+      "views": 118,
+      "downloads": 31,
+      "wallpaperCount": 13,
+      "series": [
+        "desktop",
+        "video"
+      ],
+      "topWallpapers": [
+        "2025-05-08_36203.jpg",
+        "2025-04-11_37556-a3ac6460-a11-my73bwm8vgtrmfh5v3k.jpg",
+        "2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.jpg",
+        "2025-04-12_37119-a3ac6460-a11-my73bwi578qatle2nnn.jpg",
+        "2025-09-08_38075.jpg"
       ]
     },
     {
       "tag": "海滨",
-      "score": 10.215444,
-      "views": 156,
-      "downloads": 59,
+      "score": 10.005612,
+      "views": 158,
+      "downloads": 60,
       "wallpaperCount": 16,
       "series": [
         "desktop",
@@ -776,27 +883,8 @@
       ]
     },
     {
-      "tag": "黑色长发",
-      "score": 9.419899,
-      "views": 85,
-      "downloads": 17,
-      "wallpaperCount": 12,
-      "series": [
-        "desktop",
-        "mobile",
-        "video"
-      ],
-      "topWallpapers": [
-        "微信图片_20261223171917_4808_71.png",
-        "2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.jpg",
-        "2025-06-01_35284.jpg",
-        "2025-04-30_36961.jpg",
-        "2025-07-08_36186.jpg"
-      ]
-    },
-    {
       "tag": "场景插画",
-      "score": 9.391898,
+      "score": 9.176555,
       "views": 132,
       "downloads": 42,
       "wallpaperCount": 15,
@@ -812,110 +900,20 @@
       ]
     },
     {
-      "tag": "雪山",
-      "score": 9.28118,
-      "views": 144,
-      "downloads": 53,
-      "wallpaperCount": 16,
-      "series": [
-        "desktop",
-        "avatar"
-      ],
-      "topWallpapers": [
-        "2025-04-27_36786.jpg",
-        "2025-04-29_37023.jpg",
-        "2025-11-08_40125.jpg",
-        "2026-02-27_41807.jpg",
-        "2025-10-27_38368.jpg"
-      ]
-    },
-    {
-      "tag": "建筑",
-      "score": 9.181306,
-      "views": 52,
-      "downloads": 7,
-      "wallpaperCount": 9,
+      "tag": "日系动漫",
+      "score": 9.070194,
+      "views": 76,
+      "downloads": 21,
+      "wallpaperCount": 10,
       "series": [
         "desktop"
       ],
       "topWallpapers": [
-        "微信图片_20261223171902_4804_71.png",
-        "2025-06-04_35302.jpg",
-        "2025-05-26_34993-8fc744f2-ba3-mxwz5v0fipnehiyq4dh.jpg",
-        "2025-06-25_35000.jpg",
-        "2025-07-08_35303.jpg"
-      ]
-    },
-    {
-      "tag": "古装女子",
-      "score": 9.174694,
-      "views": 64,
-      "downloads": 12,
-      "wallpaperCount": 14,
-      "series": [
-        "desktop"
-      ],
-      "topWallpapers": [
-        "2025-08-14_37749.jpg",
-        "2025-10-23_39295.jpg",
-        "2025-07-06_36155.jpg",
-        "2025-10-23_39294.jpg",
-        "2025-09-17_39351.jpg"
-      ]
-    },
-    {
-      "tag": "花卉",
-      "score": 9.056296,
-      "views": 80,
-      "downloads": 13,
-      "wallpaperCount": 14,
-      "series": [
-        "desktop",
-        "mobile"
-      ],
-      "topWallpapers": [
-        "2025-05-27_36738-8fc744f2-ba3-mxwz5ul4qtd9g6hw9bq.jpg",
-        "image_一眼心动的壁纸#壁纸#手机墙纸#..._15.jpg",
-        "2025-09-03_38000.jpg",
-        "2025-11-10_38155.jpg",
-        "2025-11-02_38154.jpg"
-      ]
-    },
-    {
-      "tag": "猫咪",
-      "score": 8.89207,
-      "views": 22,
-      "downloads": 10,
-      "wallpaperCount": 18,
-      "series": [
-        "desktop",
-        "mobile",
-        "avatar"
-      ],
-      "topWallpapers": [
-        "微信图片_2026-11-17_162140_092.jpg",
-        "微信图片_2026-11-17_162159_828.jpg",
-        "微信图片_2026-11-17_162204_901.jpg",
-        "微信图片_2026-11-17_162209_026.jpg",
-        "微信图片_2026-11-17_162221_176.jpg"
-      ]
-    },
-    {
-      "tag": "蓝发少女",
-      "score": 8.742831,
-      "views": 201,
-      "downloads": 46,
-      "wallpaperCount": 15,
-      "series": [
-        "desktop",
-        "video"
-      ],
-      "topWallpapers": [
-        "2025-09-22_38330.jpg",
-        "2025-09-14_38147.jpg",
-        "2025-09-24_38337.jpg",
-        "蓝发萌系少女的正面脸部特写-7e8c6777.mp4",
-        "蓝发少女_剑光花瓣.mp4"
+        "2025-04-11_36490-a3ac6460-a11-my73bwk1jefvvffr8.jpg",
+        "2025-06-27_36240.jpg",
+        "2025-07-05_37179.jpg",
+        "2025-06-11_37072.jpg",
+        "2025-06-04_34949.jpg"
       ]
     }
   ]

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T22:51:46.838Z",
+  "generatedAt": "2026-12-30T22:57:25.948Z",
   "windowDays": 90,
   "halfLifeDays": 30,
-  "windowStart": "2026-09-30T22:51:46.838Z",
+  "windowStart": "2026-10-01T22:57:25.948Z",
   "series": "avatar",
   "total": 184,
   "tags": [
     {
       "tag": "人像",
-      "score": 14.208418,
-      "views": 81,
+      "score": 13.908327,
+      "views": 83,
       "downloads": 31,
       "wallpaperCount": 78,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
@@ -41,8 +41,8 @@
     },
     {
       "tag": "甜妹",
-      "score": 8.418438,
-      "views": 43,
+      "score": 8.248623,
+      "views": 44,
       "downloads": 13,
       "wallpaperCount": 48,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
@@ -74,8 +74,8 @@
     },
     {
       "tag": "萌宠",
-      "score": 7.420423,
-      "views": 10,
+      "score": 7.540004,
+      "views": 12,
       "downloads": 4,
       "wallpaperCount": 14,
       "latestCreatedAt": "2026-12-29T09:25:28.264Z",
@@ -84,31 +84,31 @@
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
-          "cdnTag": "v1.5.85"
-        },
-        {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162209_026.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162221_176.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "猫咪",
-      "score": 7.1801,
-      "views": 6,
+      "score": 7.305191,
+      "views": 8,
       "downloads": 2,
       "wallpaperCount": 13,
       "latestCreatedAt": "2026-12-29T09:25:28.264Z",
@@ -117,31 +117,31 @@
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
-          "cdnTag": "v1.5.85"
-        },
-        {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162209_026.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162221_176.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "橘白猫",
-      "score": 3.948584,
-      "views": 0,
+      "score": 4.14777,
+      "views": 2,
       "downloads": 0,
       "wallpaperCount": 4,
       "latestCreatedAt": "2026-12-29T09:25:28.264Z",
@@ -150,27 +150,27 @@
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
-          "cdnTag": "v1.5.85"
-        },
-        {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162209_026.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "萌宠摄影",
-      "score": 3.948584,
-      "views": 0,
+      "score": 4.14777,
+      "views": 2,
       "downloads": 0,
       "wallpaperCount": 4,
       "latestCreatedAt": "2026-12-29T09:25:28.264Z",
@@ -180,26 +180,26 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162209_026.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162230_042.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "治愈系",
-      "score": 3.948584,
-      "views": 0,
+      "score": 4.002909,
+      "views": 1,
       "downloads": 0,
       "wallpaperCount": 4,
       "latestCreatedAt": "2026-12-29T09:25:28.264Z",
@@ -208,26 +208,26 @@
       ],
       "topWallpapers": [
         {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
-          "cdnTag": "v1.5.85"
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
-          "cdnTag": "v1.5.85"
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162209_026.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         },
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162221_176.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "IP形象",
-      "score": 3.889694,
+      "score": 3.800508,
       "views": 22,
       "downloads": 3,
       "wallpaperCount": 12,
@@ -260,7 +260,7 @@
     },
     {
       "tag": "水豚噜噜",
-      "score": 3.171935,
+      "score": 3.099207,
       "views": 18,
       "downloads": 3,
       "wallpaperCount": 8,
@@ -293,8 +293,8 @@
     },
     {
       "tag": "阳光",
-      "score": 2.98231,
-      "views": 14,
+      "score": 2.937138,
+      "views": 15,
       "downloads": 5,
       "wallpaperCount": 17,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
@@ -326,8 +326,8 @@
     },
     {
       "tag": "氛围感",
-      "score": 2.811969,
-      "views": 21,
+      "score": 2.749976,
+      "views": 22,
       "downloads": 12,
       "wallpaperCount": 14,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
@@ -359,8 +359,8 @@
     },
     {
       "tag": "微笑",
-      "score": 2.700388,
-      "views": 15,
+      "score": 2.66168,
+      "views": 16,
       "downloads": 5,
       "wallpaperCount": 15,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
@@ -392,8 +392,8 @@
     },
     {
       "tag": "温柔",
-      "score": 2.487085,
-      "views": 11,
+      "score": 2.453267,
+      "views": 12,
       "downloads": 3,
       "wallpaperCount": 14,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
@@ -425,7 +425,7 @@
     },
     {
       "tag": "微信图片",
-      "score": 2.429405,
+      "score": 2.373702,
       "views": 15,
       "downloads": 3,
       "wallpaperCount": 6,
@@ -458,7 +458,7 @@
     },
     {
       "tag": "背影",
-      "score": 1.957843,
+      "score": 1.912953,
       "views": 14,
       "downloads": 6,
       "wallpaperCount": 10,
@@ -491,7 +491,7 @@
     },
     {
       "tag": "可爱",
-      "score": 1.941372,
+      "score": 1.896859,
       "views": 8,
       "downloads": 5,
       "wallpaperCount": 11,
@@ -524,7 +524,7 @@
     },
     {
       "tag": "长发",
-      "score": 1.65868,
+      "score": 1.620649,
       "views": 9,
       "downloads": 3,
       "wallpaperCount": 9,
@@ -557,7 +557,7 @@
     },
     {
       "tag": "女孩",
-      "score": 1.508516,
+      "score": 1.473928,
       "views": 3,
       "downloads": 1,
       "wallpaperCount": 9,
@@ -590,7 +590,7 @@
     },
     {
       "tag": "温馨",
-      "score": 1.502268,
+      "score": 1.467823,
       "views": 2,
       "downloads": 1,
       "wallpaperCount": 9,
@@ -623,8 +623,8 @@
     },
     {
       "tag": "夏日",
-      "score": 1.478515,
-      "views": 1,
+      "score": 1.467823,
+      "views": 2,
       "downloads": 1,
       "wallpaperCount": 9,
       "latestCreatedAt": "2026-10-11T03:12:56.455Z",
@@ -634,6 +634,10 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/人像/甜妹/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_103845_862.webp",
+          "cdnTag": "v1.4.65"
+        },
+        {
+          "thumbnail": "/thumbnail/avatar/人像/甜妹/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_100438_691.webp",
           "cdnTag": "v1.4.65"
         },
         {
@@ -647,16 +651,12 @@
         {
           "thumbnail": "/thumbnail/avatar/人像/甜妹/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_103121_769.webp",
           "cdnTag": "v1.4.65"
-        },
-        {
-          "thumbnail": "/thumbnail/avatar/人像/甜妹/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-10-11_103518_374.webp",
-          "cdnTag": "v1.4.65"
         }
       ]
     },
     {
       "tag": "甜美",
-      "score": 1.470869,
+      "score": 1.437144,
       "views": 2,
       "downloads": 0,
       "wallpaperCount": 9,
@@ -689,7 +689,7 @@
     },
     {
       "tag": "少女",
-      "score": 1.387955,
+      "score": 1.356132,
       "views": 16,
       "downloads": 5,
       "wallpaperCount": 7,
@@ -721,8 +721,93 @@
       ]
     },
     {
+      "tag": "单眼眨眼",
+      "score": 1.109373,
+      "views": 1,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
+      "series": [
+        "avatar"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        }
+      ]
+    },
+    {
+      "tag": "复古颗粒感",
+      "score": 1.109373,
+      "views": 1,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
+      "series": [
+        "avatar"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        }
+      ]
+    },
+    {
+      "tag": "毛绒小鱼",
+      "score": 1.109373,
+      "views": 1,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
+      "series": [
+        "avatar"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        }
+      ]
+    },
+    {
+      "tag": "迷你墨镜",
+      "score": 1.109373,
+      "views": 1,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
+      "series": [
+        "avatar"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        }
+      ]
+    },
+    {
+      "tag": "俏皮眨眼",
+      "score": 1.109373,
+      "views": 1,
+      "downloads": 0,
+      "wallpaperCount": 1,
+      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
+      "series": [
+        "avatar"
+      ],
+      "topWallpapers": [
+        {
+          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
+        }
+      ]
+    },
+    {
       "tag": "萌娃",
-      "score": 1.020167,
+      "score": 0.996776,
       "views": 3,
       "downloads": 0,
       "wallpaperCount": 6,
@@ -755,7 +840,7 @@
     },
     {
       "tag": "打哈欠",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -766,13 +851,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162230_042.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "呆萌可爱",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -783,47 +868,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162230_042.webp",
-          "cdnTag": "v1.5.85"
-        }
-      ]
-    },
-    {
-      "tag": "单眼眨眼",
-      "score": 0.987146,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
-      "series": [
-        "avatar"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
-          "cdnTag": "v1.5.85"
-        }
-      ]
-    },
-    {
-      "tag": "复古颗粒感",
-      "score": 0.987146,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
-      "series": [
-        "avatar"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "橘猫",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -834,13 +885,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162221_176.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "颗粒感摄影",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -851,13 +902,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "可爱萌宠",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -868,13 +919,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162221_176.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "蓝色小鱼",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -885,13 +936,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162140_092.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "毛绒帽",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -902,30 +953,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162209_026.webp",
-          "cdnTag": "v1.5.85"
-        }
-      ]
-    },
-    {
-      "tag": "毛绒小鱼",
-      "score": 0.987146,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
-      "series": [
-        "avatar"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "眯眼",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -936,47 +970,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162209_026.webp",
-          "cdnTag": "v1.5.85"
-        }
-      ]
-    },
-    {
-      "tag": "迷你墨镜",
-      "score": 0.987146,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
-      "series": [
-        "avatar"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162204_901.webp",
-          "cdnTag": "v1.5.85"
-        }
-      ]
-    },
-    {
-      "tag": "俏皮眨眼",
-      "score": 0.987146,
-      "views": 0,
-      "downloads": 0,
-      "wallpaperCount": 1,
-      "latestCreatedAt": "2026-12-29T09:25:28.264Z",
-      "series": [
-        "avatar"
-      ],
-      "topWallpapers": [
-        {
-          "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162159_828.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "趣味摄影",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -987,13 +987,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162221_176.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "三花猫",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -1004,13 +1004,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162230_042.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "笑脸鸡蛋",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -1021,13 +1021,13 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162221_176.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     },
     {
       "tag": "慵懒治愈",
-      "score": 0.987146,
+      "score": 0.964512,
       "views": 0,
       "downloads": 0,
       "wallpaperCount": 1,
@@ -1038,7 +1038,7 @@
       "topWallpapers": [
         {
           "thumbnail": "/thumbnail/avatar/萌宠/猫咪/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-11-17_162230_042.webp",
-          "cdnTag": "v1.5.85"
+          "cdnTag": "v0.0.0-repair-avatar-20261230"
         }
       ]
     }
