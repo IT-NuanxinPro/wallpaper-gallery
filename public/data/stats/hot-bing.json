@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-30T22:57:08.536Z",
+  "exportedAt": "2026-12-31T22:51:46.842Z",
   "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
   "weekStart": "2026-12-28",
-  "monthStart": "2026-12-01",
-  "rowCount": 2774,
+  "monthStart": "2027-01-01",
+  "rowCount": 2775,
   "items": [
     {
       "asset_key": "bing:2025-12-30.jpg",
@@ -81,7 +81,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -341,7 +341,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -432,7 +432,7 @@
       "collects": 0,
       "week_views": 1,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -2785,7 +2785,7 @@
       "collects": 0,
       "week_views": 1,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -34583,7 +34583,7 @@
       "collects": 0,
       "week_views": 1,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35272,8 +35272,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-02.jpg",
@@ -35493,7 +35493,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35506,8 +35506,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-20.jpg",
@@ -35519,8 +35519,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-21.jpg",
@@ -35532,8 +35532,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-22.jpg",
@@ -35545,8 +35545,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-23.jpg",
@@ -35558,8 +35558,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-24.jpg",
@@ -35571,8 +35571,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-25.jpg",
@@ -35584,8 +35584,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-26.jpg",
@@ -35597,8 +35597,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-27.jpg",
@@ -35610,8 +35610,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-28.jpg",
@@ -35623,8 +35623,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-29.jpg",
@@ -35636,8 +35636,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-11-30.jpg",
@@ -35649,8 +35649,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-01.jpg",
@@ -35662,8 +35662,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 6,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-02.jpg",
@@ -35675,8 +35675,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 2
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-04.jpg",
@@ -35701,8 +35701,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 5,
-      "month_downloads": 3
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-06.jpg",
@@ -35714,8 +35714,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 4,
-      "month_downloads": 2
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-07.jpg",
@@ -35727,8 +35727,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 5,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-08.jpg",
@@ -35740,8 +35740,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 6,
-      "month_downloads": 4
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-09.jpg",
@@ -35753,8 +35753,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-10.jpg",
@@ -35766,7 +35766,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35779,8 +35779,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 3,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-12.jpg",
@@ -35805,7 +35805,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35818,7 +35818,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35831,7 +35831,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35844,7 +35844,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35857,8 +35857,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-18.jpg",
@@ -35870,8 +35870,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 2,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-19.jpg",
@@ -35883,8 +35883,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-20.jpg",
@@ -35896,8 +35896,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-21.jpg",
@@ -35909,8 +35909,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 3,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-22.jpg",
@@ -35922,8 +35922,8 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
-      "month_downloads": 1
+      "month_views": 0,
+      "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-23.jpg",
@@ -35948,7 +35948,7 @@
       "collects": 0,
       "week_views": 1,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35961,7 +35961,7 @@
       "collects": 0,
       "week_views": 1,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -35974,7 +35974,7 @@
       "collects": 0,
       "week_views": 0,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
@@ -36013,20 +36013,33 @@
       "collects": 0,
       "week_views": 2,
       "week_downloads": 0,
-      "month_views": 2,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-30.jpg",
       "image_id": "bing-2026-12-30.jpg",
       "legacy_ambiguous": false,
-      "views": 1,
+      "views": 2,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 1,
+      "week_views": 2,
       "week_downloads": 0,
-      "month_views": 1,
+      "month_views": 0,
+      "month_downloads": 0
+    },
+    {
+      "asset_key": "bing:bing-2026-12-31.jpg",
+      "image_id": "bing-2026-12-31.jpg",
+      "legacy_ambiguous": false,
+      "views": 0,
+      "downloads": 0,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 0,
+      "week_downloads": 0,
+      "month_views": 0,
       "month_downloads": 0
     },
     {
