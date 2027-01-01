@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "exportedAt": "2026-12-31T22:51:46.842Z",
+  "exportedAt": "2027-01-01T22:54:38.679Z",
   "periodStartedAt": "2026-11-09T04:45:31.225389+00:00",
   "weekStart": "2026-12-28",
   "monthStart": "2027-01-01",
-  "rowCount": 2775,
+  "rowCount": 2776,
   "items": [
     {
       "asset_key": "bing:2025-12-30.jpg",
@@ -35838,13 +35838,13 @@
       "asset_key": "bing:bing-2026-12-16.jpg",
       "image_id": "bing-2026-12-16.jpg",
       "legacy_ambiguous": false,
-      "views": 1,
+      "views": 2,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 0,
+      "week_views": 1,
       "week_downloads": 0,
-      "month_views": 0,
+      "month_views": 1,
       "month_downloads": 0
     },
     {
@@ -36007,26 +36007,26 @@
       "asset_key": "bing:bing-2026-12-29.jpg",
       "image_id": "bing-2026-12-29.jpg",
       "legacy_ambiguous": false,
-      "views": 2,
+      "views": 3,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
+      "week_views": 3,
       "week_downloads": 0,
-      "month_views": 0,
+      "month_views": 1,
       "month_downloads": 0
     },
     {
       "asset_key": "bing:bing-2026-12-30.jpg",
       "image_id": "bing-2026-12-30.jpg",
       "legacy_ambiguous": false,
-      "views": 2,
+      "views": 3,
       "downloads": 0,
       "likes": 0,
       "collects": 0,
-      "week_views": 2,
+      "week_views": 3,
       "week_downloads": 0,
-      "month_views": 0,
+      "month_views": 1,
       "month_downloads": 0
     },
     {
@@ -36041,6 +36041,19 @@
       "week_downloads": 0,
       "month_views": 0,
       "month_downloads": 0
+    },
+    {
+      "asset_key": "bing:bing-2027-01-01.jpg",
+      "image_id": "bing-2027-01-01.jpg",
+      "legacy_ambiguous": false,
+      "views": 1,
+      "downloads": 1,
+      "likes": 0,
+      "collects": 0,
+      "week_views": 1,
+      "week_downloads": 1,
+      "month_views": 1,
+      "month_downloads": 1
     },
     {
       "asset_key": "bing:微信图片_20260120161635_519_4.jpg",
